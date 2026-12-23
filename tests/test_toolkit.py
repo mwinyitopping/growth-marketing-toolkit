@@ -315,6 +315,15 @@ class Package(unittest.TestCase):
             for part in ("## Log the decision", "## B2B and B2C", "## Limits"):
                 self.assertIn(part, text, path)
 
+    def test_gemini_and_copilot_zips(self):
+        """Both apps want SKILL.md at the top level of the ZIP."""
+        import zipfile
+        root = Path(ROOT)
+        for skill in root.glob("skills/*/SKILL.md"):
+            self.assertLess(len(skill.read_text(encoding="utf-8")), 20000, skill)
+            with zipfile.ZipFile(root / "downloads/gemini-copilot" / f"{skill.parent.name}.zip") as archive:
+                self.assertEqual(archive.read("SKILL.md"), skill.read_bytes())
+
     def test_business_file(self):
         """Every skill reads the business file with the same words, and only the setup skill writes it."""
         lines = set()

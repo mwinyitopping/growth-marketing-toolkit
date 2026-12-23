@@ -72,6 +72,64 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 This runs on your own computer, so you need Python 3.9 or newer there. Check with `python3 --version`. Then open the folder with your exports and ask.
 
+### In Codex, Microsoft Copilot or Gemini
+
+The skills use the open SKILL.md format, which these apps read too. The steps come from each company's own help pages, read on 23 December 2026.
+
+<details>
+<summary><b>Codex</b>: the whole toolkit at once</summary>
+
+1. Open a terminal and paste these two lines. They need the [Codex CLI](https://github.com/openai/codex).
+
+   ```
+   codex plugin marketplace add mwinyitopping/growth-marketing-toolkit
+   codex plugin add growth-marketing-toolkit@growth-marketing-toolkit
+   ```
+
+2. Restart Codex or the ChatGPT desktop app.
+3. Open the folder with your exports and ask. To name a skill, type `$` in the CLI or `@` in the app, then pick it.
+
+The scripts run on your own computer, so you need Python 3.9 or newer. OpenAI says its IDE extension does not support plugins. Sources: [plugins](https://learn.chatgpt.com/docs/plugins), [adding a marketplace](https://developers.openai.com/plugins/build/plugins), [skills](https://learn.chatgpt.com/docs/build-skills).
+
+</details>
+
+<details>
+<summary><b>Microsoft Copilot</b>: one skill at a time, Premium only</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. In Copilot, open **Home**, right-click **Agents**, and choose **More agents**.
+3. Open **Add**, choose **Upload skill**, and pick the ZIP.
+4. Check the name and description, then save.
+5. Start a chat, pick the skill under Agents & Skills, attach your export, and ask.
+
+Microsoft says skills need Microsoft Copilot (Premium). It accepts Python scripts, without internet access. You also need permission to open Agents & Skills, so ask your admin if you do not see it. Sources: [adding skills](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot), [what scripts can do](https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills).
+
+</details>
+
+<details>
+<summary><b>Gemini</b>: one skill at a time</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. On [gemini.google.com](https://gemini.google.com), open **Customize**, then **Skills**.
+3. Click **Create**, then **Upload**. Pick the ZIP, click **Open**, then **Upload**.
+4. Review it and click **Create**.
+5. In a chat, type `/`, pick the skill, attach your export, and ask.
+
+Google says you must be 18 or over and signed in. It says scripts can run, but not ones that need the internet. Sources: [bringing skills from other apps](https://support.google.com/gemini/answer/18977944), [using skills](https://support.google.com/gemini/answer/17094296).
+
+</details>
+
+<details>
+<summary><b>Downloads for Copilot and Gemini</b></summary>
+
+These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
+
+[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+
+</details>
+
+**Check the numbers.** When a skill uses a script, ask: "Did the script run? Paste its raw output." If it did not run, do not rely on the numbers. Attach `about-business.md` to each new chat, unless the app works in your folder.
+
 ### Why does it mention Python?
 
 Every skill except Business setup comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
