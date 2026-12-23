@@ -1,0 +1,289 @@
+period,engine,question,kind,mentioned,cited,competitors
+previous,ChatGPT,best freight audit software,category,no,no,Rival One;Rival Two
+previous,ChatGPT,best freight audit software,category,no,no,
+previous,ChatGPT,best freight audit software,category,no,no,Rival One
+previous,ChatGPT,how to dispute a carrier invoice,category,no,no,Rival Two
+previous,ChatGPT,how to dispute a carrier invoice,category,no,no,Rival One
+previous,ChatGPT,how to dispute a carrier invoice,category,no,no,Rival One
+previous,ChatGPT,freight invoice automation tools,category,no,no,Rival Two
+previous,ChatGPT,freight invoice automation tools,category,no,no,Rival One
+previous,ChatGPT,freight invoice automation tools,category,no,no,Rival One
+previous,ChatGPT,software to catch duplicate freight charges,category,no,no,Rival One
+previous,ChatGPT,software to catch duplicate freight charges,category,no,no,
+previous,ChatGPT,software to catch duplicate freight charges,category,no,no,Rival Two
+previous,ChatGPT,tms with invoice matching,category,no,no,Rival One
+previous,ChatGPT,tms with invoice matching,category,no,no,Rival One
+previous,ChatGPT,tms with invoice matching,category,no,no,Rival One
+previous,ChatGPT,freight audit for small shippers,category,yes,yes,Rival One
+previous,ChatGPT,freight audit for small shippers,category,no,no,Rival One
+previous,ChatGPT,freight audit for small shippers,category,yes,no,Rival Two
+previous,ChatGPT,how to reduce accessorial charges,category,yes,yes,Rival One;Rival Two
+previous,ChatGPT,how to reduce accessorial charges,category,no,no,Rival Two
+previous,ChatGPT,how to reduce accessorial charges,category,yes,yes,
+previous,ChatGPT,freight payment companies compared,category,no,no,Rival One
+previous,ChatGPT,freight payment companies compared,category,no,no,Rival One;Rival Two
+previous,ChatGPT,freight payment companies compared,category,no,no,Rival One
+previous,ChatGPT,ltl invoice errors,category,yes,yes,Rival One
+previous,ChatGPT,ltl invoice errors,category,yes,yes,Rival Two
+previous,ChatGPT,ltl invoice errors,category,no,no,
+previous,ChatGPT,audit parcel invoices automatically,category,no,no,Rival One
+previous,ChatGPT,audit parcel invoices automatically,category,yes,no,Rival One;Rival Two
+previous,ChatGPT,audit parcel invoices automatically,category,yes,no,Rival One
+previous,ChatGPT,3pl billing software,category,no,no,Rival Two
+previous,ChatGPT,3pl billing software,category,no,no,Rival One;Rival Two
+previous,ChatGPT,3pl billing software,category,no,no,
+previous,ChatGPT,freight spend dashboard,category,no,no,Rival One;Rival Two
+previous,ChatGPT,freight spend dashboard,category,no,no,Rival Two
+previous,ChatGPT,freight spend dashboard,category,no,no,Rival One
+previous,ChatGPT,who offers freight audit apis,category,no,no,Rival One
+previous,ChatGPT,who offers freight audit apis,category,no,no,
+previous,ChatGPT,who offers freight audit apis,category,no,no,
+previous,ChatGPT,freight claims software,category,no,no,Rival One
+previous,ChatGPT,freight claims software,category,no,no,
+previous,ChatGPT,freight claims software,category,no,no,
+previous,ChatGPT,best tools for logistics finance teams,category,no,no,Rival One
+previous,ChatGPT,best tools for logistics finance teams,category,yes,yes,
+previous,ChatGPT,best tools for logistics finance teams,category,no,no,
+previous,ChatGPT,outsourced freight audit cost,category,no,no,Rival Two
+previous,ChatGPT,outsourced freight audit cost,category,no,no,
+previous,ChatGPT,outsourced freight audit cost,category,yes,no,Rival One
+previous,ChatGPT,freight accrual software,category,no,no,Rival One
+previous,ChatGPT,freight accrual software,category,no,no,Rival One
+previous,ChatGPT,freight accrual software,category,no,no,Rival One;Rival Two
+previous,ChatGPT,carrier contract rate checker,category,no,no,Rival One
+previous,ChatGPT,carrier contract rate checker,category,no,no,Rival One
+previous,ChatGPT,carrier contract rate checker,category,yes,yes,Rival One
+previous,ChatGPT,invoice matching for logistics,category,no,no,Rival One
+previous,ChatGPT,invoice matching for logistics,category,no,no,
+previous,ChatGPT,invoice matching for logistics,category,no,no,Rival Two
+previous,ChatGPT,fuel surcharge calculator software,category,no,no,Rival One;Rival Two
+previous,ChatGPT,fuel surcharge calculator software,category,no,no,Rival One
+previous,ChatGPT,fuel surcharge calculator software,category,no,no,Rival One
+previous,ChatGPT,is example freight any good,brand,yes,no,Rival One;Rival Two
+previous,ChatGPT,is example freight any good,brand,yes,yes,
+previous,ChatGPT,is example freight any good,brand,yes,no,
+previous,ChatGPT,example freight pricing,brand,yes,no,Rival Two
+previous,ChatGPT,example freight pricing,brand,no,no,Rival One
+previous,ChatGPT,example freight pricing,brand,yes,no,Rival One
+previous,ChatGPT,example freight vs rival one,brand,yes,no,Rival One
+previous,ChatGPT,example freight vs rival one,brand,yes,yes,
+previous,ChatGPT,example freight vs rival one,brand,yes,yes,Rival One
+previous,ChatGPT,example freight reviews,brand,yes,yes,Rival One
+previous,ChatGPT,example freight reviews,brand,yes,yes,Rival Two
+previous,ChatGPT,example freight reviews,brand,yes,no,
+previous,Perplexity,best freight audit software,category,no,no,Rival One
+previous,Perplexity,best freight audit software,category,no,no,Rival One;Rival Two
+previous,Perplexity,best freight audit software,category,no,no,Rival One
+previous,Perplexity,how to dispute a carrier invoice,category,no,no,
+previous,Perplexity,how to dispute a carrier invoice,category,no,no,
+previous,Perplexity,how to dispute a carrier invoice,category,no,no,
+previous,Perplexity,freight invoice automation tools,category,no,no,Rival Two
+previous,Perplexity,freight invoice automation tools,category,yes,yes,Rival One
+previous,Perplexity,freight invoice automation tools,category,no,no,Rival One;Rival Two
+previous,Perplexity,software to catch duplicate freight charges,category,no,no,Rival One
+previous,Perplexity,software to catch duplicate freight charges,category,no,no,Rival One;Rival Two
+previous,Perplexity,software to catch duplicate freight charges,category,no,no,Rival One;Rival Two
+previous,Perplexity,tms with invoice matching,category,no,no,
+previous,Perplexity,tms with invoice matching,category,no,no,Rival One;Rival Two
+previous,Perplexity,tms with invoice matching,category,no,no,
+previous,Perplexity,freight audit for small shippers,category,no,no,
+previous,Perplexity,freight audit for small shippers,category,no,no,Rival One;Rival Two
+previous,Perplexity,freight audit for small shippers,category,no,no,
+previous,Perplexity,how to reduce accessorial charges,category,no,no,Rival One
+previous,Perplexity,how to reduce accessorial charges,category,no,no,
+previous,Perplexity,how to reduce accessorial charges,category,no,no,Rival One;Rival Two
+previous,Perplexity,freight payment companies compared,category,no,no,
+previous,Perplexity,freight payment companies compared,category,no,no,
+previous,Perplexity,freight payment companies compared,category,no,no,Rival One
+previous,Perplexity,ltl invoice errors,category,no,no,Rival Two
+previous,Perplexity,ltl invoice errors,category,no,no,Rival One
+previous,Perplexity,ltl invoice errors,category,yes,no,Rival One
+previous,Perplexity,audit parcel invoices automatically,category,no,no,
+previous,Perplexity,audit parcel invoices automatically,category,no,no,Rival One
+previous,Perplexity,audit parcel invoices automatically,category,yes,yes,Rival Two
+previous,Perplexity,3pl billing software,category,no,no,Rival One
+previous,Perplexity,3pl billing software,category,no,no,Rival Two
+previous,Perplexity,3pl billing software,category,yes,yes,
+previous,Perplexity,freight spend dashboard,category,no,no,
+previous,Perplexity,freight spend dashboard,category,no,no,Rival Two
+previous,Perplexity,freight spend dashboard,category,no,no,Rival One
+previous,Perplexity,who offers freight audit apis,category,no,no,Rival Two
+previous,Perplexity,who offers freight audit apis,category,no,no,Rival One
+previous,Perplexity,who offers freight audit apis,category,yes,yes,
+previous,Perplexity,freight claims software,category,no,no,
+previous,Perplexity,freight claims software,category,no,no,Rival One
+previous,Perplexity,freight claims software,category,no,no,Rival One;Rival Two
+previous,Perplexity,best tools for logistics finance teams,category,no,no,
+previous,Perplexity,best tools for logistics finance teams,category,no,no,Rival One
+previous,Perplexity,best tools for logistics finance teams,category,yes,yes,
+previous,Perplexity,outsourced freight audit cost,category,no,no,Rival One;Rival Two
+previous,Perplexity,outsourced freight audit cost,category,yes,no,Rival One
+previous,Perplexity,outsourced freight audit cost,category,no,no,Rival One
+previous,Perplexity,freight accrual software,category,no,no,
+previous,Perplexity,freight accrual software,category,no,no,Rival One
+previous,Perplexity,freight accrual software,category,no,no,Rival Two
+previous,Perplexity,carrier contract rate checker,category,yes,yes,
+previous,Perplexity,carrier contract rate checker,category,no,no,Rival One;Rival Two
+previous,Perplexity,carrier contract rate checker,category,yes,no,Rival One;Rival Two
+previous,Perplexity,invoice matching for logistics,category,no,no,
+previous,Perplexity,invoice matching for logistics,category,no,no,Rival Two
+previous,Perplexity,invoice matching for logistics,category,no,no,
+previous,Perplexity,fuel surcharge calculator software,category,no,no,Rival One
+previous,Perplexity,fuel surcharge calculator software,category,no,no,Rival One;Rival Two
+previous,Perplexity,fuel surcharge calculator software,category,no,no,Rival One
+previous,Perplexity,is example freight any good,brand,yes,yes,Rival One
+previous,Perplexity,is example freight any good,brand,yes,no,Rival One;Rival Two
+previous,Perplexity,is example freight any good,brand,yes,no,Rival One
+previous,Perplexity,example freight pricing,brand,yes,yes,Rival One
+previous,Perplexity,example freight pricing,brand,yes,no,Rival One;Rival Two
+previous,Perplexity,example freight pricing,brand,no,no,Rival One;Rival Two
+previous,Perplexity,example freight vs rival one,brand,yes,no,Rival One
+previous,Perplexity,example freight vs rival one,brand,yes,yes,Rival Two
+previous,Perplexity,example freight vs rival one,brand,yes,no,Rival One
+previous,Perplexity,example freight reviews,brand,yes,no,Rival One;Rival Two
+previous,Perplexity,example freight reviews,brand,yes,yes,Rival Two
+previous,Perplexity,example freight reviews,brand,yes,no,Rival One
+current,ChatGPT,best freight audit software,category,no,no,
+current,ChatGPT,best freight audit software,category,no,no,Rival One;Rival Two
+current,ChatGPT,best freight audit software,category,no,no,
+current,ChatGPT,how to dispute a carrier invoice,category,no,no,
+current,ChatGPT,how to dispute a carrier invoice,category,no,no,Rival One;Rival Two
+current,ChatGPT,how to dispute a carrier invoice,category,no,no,
+current,ChatGPT,freight invoice automation tools,category,no,no,Rival One
+current,ChatGPT,freight invoice automation tools,category,no,no,
+current,ChatGPT,freight invoice automation tools,category,no,no,Rival One
+current,ChatGPT,software to catch duplicate freight charges,category,no,no,
+current,ChatGPT,software to catch duplicate freight charges,category,no,no,Rival Two
+current,ChatGPT,software to catch duplicate freight charges,category,no,no,Rival One;Rival Two
+current,ChatGPT,tms with invoice matching,category,no,no,Rival One;Rival Two
+current,ChatGPT,tms with invoice matching,category,yes,yes,
+current,ChatGPT,tms with invoice matching,category,no,no,
+current,ChatGPT,freight audit for small shippers,category,yes,no,Rival One
+current,ChatGPT,freight audit for small shippers,category,no,no,
+current,ChatGPT,freight audit for small shippers,category,no,no,Rival One
+current,ChatGPT,how to reduce accessorial charges,category,no,no,Rival One
+current,ChatGPT,how to reduce accessorial charges,category,yes,yes,
+current,ChatGPT,how to reduce accessorial charges,category,no,no,Rival One
+current,ChatGPT,freight payment companies compared,category,no,no,
+current,ChatGPT,freight payment companies compared,category,no,no,Rival Two
+current,ChatGPT,freight payment companies compared,category,no,no,Rival One
+current,ChatGPT,ltl invoice errors,category,yes,yes,Rival One
+current,ChatGPT,ltl invoice errors,category,no,no,
+current,ChatGPT,ltl invoice errors,category,no,no,Rival One;Rival Two
+current,ChatGPT,audit parcel invoices automatically,category,yes,no,
+current,ChatGPT,audit parcel invoices automatically,category,no,no,Rival One
+current,ChatGPT,audit parcel invoices automatically,category,no,no,
+current,ChatGPT,3pl billing software,category,no,no,
+current,ChatGPT,3pl billing software,category,yes,no,
+current,ChatGPT,3pl billing software,category,no,no,Rival One
+current,ChatGPT,freight spend dashboard,category,no,no,Rival One
+current,ChatGPT,freight spend dashboard,category,no,no,Rival One;Rival Two
+current,ChatGPT,freight spend dashboard,category,no,no,
+current,ChatGPT,who offers freight audit apis,category,no,no,
+current,ChatGPT,who offers freight audit apis,category,no,no,Rival Two
+current,ChatGPT,who offers freight audit apis,category,no,no,Rival One;Rival Two
+current,ChatGPT,freight claims software,category,no,no,
+current,ChatGPT,freight claims software,category,no,no,Rival One
+current,ChatGPT,freight claims software,category,no,no,
+current,ChatGPT,best tools for logistics finance teams,category,no,no,Rival One
+current,ChatGPT,best tools for logistics finance teams,category,no,no,Rival One
+current,ChatGPT,best tools for logistics finance teams,category,no,no,Rival Two
+current,ChatGPT,outsourced freight audit cost,category,no,no,Rival One
+current,ChatGPT,outsourced freight audit cost,category,yes,no,
+current,ChatGPT,outsourced freight audit cost,category,yes,no,
+current,ChatGPT,freight accrual software,category,no,no,Rival One
+current,ChatGPT,freight accrual software,category,no,no,
+current,ChatGPT,freight accrual software,category,no,no,Rival One
+current,ChatGPT,carrier contract rate checker,category,yes,yes,
+current,ChatGPT,carrier contract rate checker,category,yes,yes,Rival Two
+current,ChatGPT,carrier contract rate checker,category,yes,yes,Rival One;Rival Two
+current,ChatGPT,invoice matching for logistics,category,no,no,
+current,ChatGPT,invoice matching for logistics,category,yes,no,Rival One
+current,ChatGPT,invoice matching for logistics,category,no,no,
+current,ChatGPT,fuel surcharge calculator software,category,no,no,
+current,ChatGPT,fuel surcharge calculator software,category,yes,yes,Rival One
+current,ChatGPT,fuel surcharge calculator software,category,yes,no,Rival Two
+current,ChatGPT,is example freight any good,brand,yes,no,
+current,ChatGPT,is example freight any good,brand,yes,no,Rival Two
+current,ChatGPT,is example freight any good,brand,yes,no,
+current,ChatGPT,example freight pricing,brand,yes,yes,Rival Two
+current,ChatGPT,example freight pricing,brand,yes,no,
+current,ChatGPT,example freight pricing,brand,yes,no,
+current,ChatGPT,example freight vs rival one,brand,yes,no,Rival Two
+current,ChatGPT,example freight vs rival one,brand,yes,no,
+current,ChatGPT,example freight vs rival one,brand,yes,no,Rival One
+current,ChatGPT,example freight reviews,brand,yes,yes,Rival One;Rival Two
+current,ChatGPT,example freight reviews,brand,yes,yes,Rival Two
+current,ChatGPT,example freight reviews,brand,yes,yes,
+current,Perplexity,best freight audit software,category,no,no,
+current,Perplexity,best freight audit software,category,no,no,Rival Two
+current,Perplexity,best freight audit software,category,no,no,Rival Two
+current,Perplexity,how to dispute a carrier invoice,category,no,no,Rival One
+current,Perplexity,how to dispute a carrier invoice,category,no,no,Rival One
+current,Perplexity,how to dispute a carrier invoice,category,no,no,Rival One
+current,Perplexity,freight invoice automation tools,category,no,no,Rival One;Rival Two
+current,Perplexity,freight invoice automation tools,category,no,no,Rival One
+current,Perplexity,freight invoice automation tools,category,yes,no,Rival One
+current,Perplexity,software to catch duplicate freight charges,category,yes,no,Rival One;Rival Two
+current,Perplexity,software to catch duplicate freight charges,category,no,no,Rival One;Rival Two
+current,Perplexity,software to catch duplicate freight charges,category,no,no,
+current,Perplexity,tms with invoice matching,category,no,no,Rival Two
+current,Perplexity,tms with invoice matching,category,no,no,Rival One
+current,Perplexity,tms with invoice matching,category,no,no,Rival One
+current,Perplexity,freight audit for small shippers,category,no,no,Rival One;Rival Two
+current,Perplexity,freight audit for small shippers,category,no,no,Rival One;Rival Two
+current,Perplexity,freight audit for small shippers,category,no,no,
+current,Perplexity,how to reduce accessorial charges,category,no,no,Rival One
+current,Perplexity,how to reduce accessorial charges,category,no,no,Rival Two
+current,Perplexity,how to reduce accessorial charges,category,no,no,Rival One;Rival Two
+current,Perplexity,freight payment companies compared,category,no,no,Rival One;Rival Two
+current,Perplexity,freight payment companies compared,category,no,no,Rival One;Rival Two
+current,Perplexity,freight payment companies compared,category,no,no,Rival One
+current,Perplexity,ltl invoice errors,category,yes,yes,Rival One
+current,Perplexity,ltl invoice errors,category,no,no,Rival One
+current,Perplexity,ltl invoice errors,category,yes,yes,
+current,Perplexity,audit parcel invoices automatically,category,no,no,Rival One
+current,Perplexity,audit parcel invoices automatically,category,yes,yes,Rival One
+current,Perplexity,audit parcel invoices automatically,category,yes,no,Rival One
+current,Perplexity,3pl billing software,category,no,no,Rival Two
+current,Perplexity,3pl billing software,category,no,no,Rival One
+current,Perplexity,3pl billing software,category,yes,yes,Rival One;Rival Two
+current,Perplexity,freight spend dashboard,category,no,no,Rival One
+current,Perplexity,freight spend dashboard,category,no,no,
+current,Perplexity,freight spend dashboard,category,no,no,Rival Two
+current,Perplexity,who offers freight audit apis,category,no,no,Rival One
+current,Perplexity,who offers freight audit apis,category,no,no,
+current,Perplexity,who offers freight audit apis,category,no,no,Rival One;Rival Two
+current,Perplexity,freight claims software,category,no,no,Rival One
+current,Perplexity,freight claims software,category,no,no,Rival One;Rival Two
+current,Perplexity,freight claims software,category,no,no,
+current,Perplexity,best tools for logistics finance teams,category,no,no,Rival One
+current,Perplexity,best tools for logistics finance teams,category,no,no,Rival One
+current,Perplexity,best tools for logistics finance teams,category,no,no,Rival One;Rival Two
+current,Perplexity,outsourced freight audit cost,category,no,no,Rival One;Rival Two
+current,Perplexity,outsourced freight audit cost,category,no,no,Rival One;Rival Two
+current,Perplexity,outsourced freight audit cost,category,no,no,Rival One;Rival Two
+current,Perplexity,freight accrual software,category,no,no,
+current,Perplexity,freight accrual software,category,no,no,Rival One
+current,Perplexity,freight accrual software,category,no,no,Rival One
+current,Perplexity,carrier contract rate checker,category,yes,no,Rival One
+current,Perplexity,carrier contract rate checker,category,no,no,Rival One;Rival Two
+current,Perplexity,carrier contract rate checker,category,no,no,Rival One
+current,Perplexity,invoice matching for logistics,category,yes,yes,Rival One;Rival Two
+current,Perplexity,invoice matching for logistics,category,no,no,
+current,Perplexity,invoice matching for logistics,category,yes,no,Rival One;Rival Two
+current,Perplexity,fuel surcharge calculator software,category,yes,yes,Rival One
+current,Perplexity,fuel surcharge calculator software,category,no,no,Rival One;Rival Two
+current,Perplexity,fuel surcharge calculator software,category,no,no,Rival One
+current,Perplexity,is example freight any good,brand,yes,yes,Rival One;Rival Two
+current,Perplexity,is example freight any good,brand,yes,yes,
+current,Perplexity,is example freight any good,brand,yes,no,Rival One
+current,Perplexity,example freight pricing,brand,yes,yes,
+current,Perplexity,example freight pricing,brand,yes,yes,Rival One
+current,Perplexity,example freight pricing,brand,yes,yes,
+current,Perplexity,example freight vs rival one,brand,yes,no,
+current,Perplexity,example freight vs rival one,brand,yes,no,
+current,Perplexity,example freight vs rival one,brand,yes,no,
+current,Perplexity,example freight reviews,brand,yes,no,
+current,Perplexity,example freight reviews,brand,yes,no,Rival One;Rival Two
+current,Perplexity,example freight reviews,brand,yes,yes,

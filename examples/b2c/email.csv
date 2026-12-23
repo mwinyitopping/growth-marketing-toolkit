@@ -1,0 +1,8 @@
+name,kind,audience,delivered,opens,clicks,conversions,unsubscribes,complaints,bounces,revenue
+Welcome 1,flow,new,6200,3300,620,236,31,2,60,13900
+Cart reminder,flow,active,4100,2150,690,287,12,1,9,18100
+New serum launch,campaign,active,38000,17900,1290,342,95,15,110,21200
+Weekend sale,campaign,active,37500,16100,1610,468,131,21,104,25700
+Weekend sale,campaign,lapsed,52000,9100,420,71,910,214,1690,3900
+You will not believe this,campaign,active,37200,22300,410,58,260,44,101,3300
+Win back,flow,lapsed,5200,1100,95,19,88,9,120,1050

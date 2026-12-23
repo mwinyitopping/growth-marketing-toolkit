@@ -1,0 +1,7 @@
+channel,expected_cost,max_cost,max_spend,evidence,committed
+Google Shopping,21,34,20000,3,
+Brand search,9,34,4000,2,
+Meta Ads,31,34,,2,
+TikTok Ads,30,34,,1,
+Influencers,45,34,,1,
+Pinterest Ads,33,34,,1,

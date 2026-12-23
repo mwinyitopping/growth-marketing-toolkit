@@ -1,0 +1,12 @@
+{
+  "name": "growth-marketing-toolkit",
+  "owner": { "name": "Mwinyi Topping" },
+  "description": "Claude skills for growth marketers, B2B and B2C. Measure what works, decide what to fix, pace the budget.",
+  "plugins": [
+    {
+      "name": "growth-marketing-toolkit",
+      "source": "./",
+      "description": "Eleven skills: test reading, growth reviews, budget pacing, paid media, SEO, GEO, CRO, email, copywriting, organic social and referrals. One shared decision log."
+    }
+  ]
+}

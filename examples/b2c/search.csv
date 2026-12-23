@@ -1,0 +1,135 @@
+period,query,page,clicks,impressions,position
+previous,sunscreen for oily skin,/sun,3187,30000,3.0
+previous,spf moisturizer,/sun,1823,24000,4.1
+previous,after sun lotion,/sun,2357,15000,2.2
+previous,example skin,/,5848,9000,1.0
+previous,vitamin c serum,/serum,770,18000,6.0
+previous,retinol for beginners,/guides/retinol,1118,21000,5.2
+previous,gentle face wash,/cleanser,392,12000,7.4
+previous,face examples 0,/cleanser,40,1354,7.0
+previous,skin template 1,/guides/a,19,719,7.7
+previous,face guide 2,/cleanser,11,2051,17.0
+previous,cream examples 3,/guides/b,13,436,9.9
+previous,cream for beginners 4,/guides/b,16,1277,13.2
+previous,skin cost 5,/cleanser,7,701,13.4
+previous,cream ideas 6,/guides/b,60,1671,7.5
+previous,face for beginners 7,/cleanser,13,1278,13.7
+previous,cream guide 8,/serum,9,1578,16.7
+previous,serum ideas 9,/guides/b,62,1855,7.7
+previous,serum examples 10,/guides/a,7,997,17.4
+previous,skin ideas 11,/cleanser,17,2394,14.7
+previous,face for beginners 12,/guides/a,27,1385,10.3
+previous,face for beginners 13,/guides/a,18,1295,11.3
+previous,serum cost 14,/serum,29,1113,8.3
+previous,cream template 15,/guides/a,143,1393,3.3
+previous,face ideas 16,/cleanser,7,384,12.1
+previous,face near me 17,/serum,270,2463,3.4
+previous,skin cost 18,/guides/b,29,2525,10.6
+previous,serum guide 19,/serum,4,804,15.7
+previous,cream near me 20,/guides/b,130,2552,6.1
+previous,skin examples 21,/cleanser,105,2579,5.6
+previous,face for beginners 22,/cleanser,259,2303,2.9
+previous,skin examples 23,/serum,48,373,2.1
+previous,skin reviews 24,/serum,19,2357,10.6
+previous,cream cost 25,/serum,18,392,5.2
+previous,face reviews 26,/guides/a,26,2594,12.4
+previous,skin reviews 27,/serum,20,1871,12.6
+previous,face for beginners 28,/cleanser,15,1987,14.4
+previous,serum ideas 29,/guides/a,19,2398,16.2
+previous,cream for beginners 30,/guides/a,23,681,7.9
+previous,cream guide 31,/cleanser,5,531,13.6
+previous,cream reviews 32,/guides/b,16,1486,11.8
+previous,cream examples 33,/serum,10,1600,15.5
+previous,face guide 34,/guides/a,332,2031,1.9
+previous,cream reviews 35,/guides/a,33,1541,9.8
+previous,cream examples 36,/serum,99,1260,3.9
+previous,cream guide 37,/serum,37,2191,9.7
+previous,face guide 38,/guides/b,91,1043,4.1
+previous,skin near me 39,/serum,22,1020,9.2
+previous,serum ideas 40,/serum,9,303,7.8
+previous,cream ideas 41,/serum,3,718,13.6
+previous,skin cost 42,/serum,60,2248,8.1
+previous,face for beginners 43,/serum,7,1105,15.1
+previous,serum examples 44,/cleanser,3,729,15.4
+previous,skin for beginners 45,/guides/a,16,1916,14.4
+previous,serum near me 46,/cleanser,246,1555,2.4
+previous,skin reviews 47,/guides/b,237,2299,2.9
+previous,face guide 48,/serum,32,1263,7.9
+previous,skin for beginners 49,/guides/a,20,943,10.4
+previous,serum ideas 50,/guides/b,114,2409,5.1
+previous,skin cost 51,/serum,115,1726,3.8
+previous,serum for beginners 52,/guides/a,52,1586,8.0
+previous,serum for beginners 53,/guides/a,99,1607,4.4
+previous,face for beginners 54,/serum,18,2098,12.3
+previous,face guide 55,/guides/b,31,1637,8.0
+previous,skin examples 56,/guides/a,5,694,17.0
+previous,skin for beginners 57,/guides/b,55,1974,8.4
+previous,face ideas 58,/guides/b,7,1113,16.5
+previous,cream cost 59,/guides/b,26,1484,10.2
+current,sunscreen for oily skin,/sun,1172,11500,2.9
+current,spf moisturizer,/sun,775,10500,4.0
+current,after sun lotion,/sun,562,3600,2.2
+current,example skin,/,5943,9178,1.0
+current,vitamin c serum,/serum,821,18583,6.0
+current,retinol for beginners,/guides/retinol,677,20600,6.6
+current,gentle face wash,/cleanser,392,11807,7.4
+current,face examples 0,/cleanser,54,1369,7.0
+current,skin template 1,/guides/a,22,739,7.7
+current,face guide 2,/cleanser,12,1970,17.0
+current,cream examples 3,/guides/b,10,431,9.9
+current,cream for beginners 4,/guides/b,13,1246,13.2
+current,skin cost 5,/cleanser,4,685,13.4
+current,cream ideas 6,/guides/b,47,1725,7.5
+current,face for beginners 7,/cleanser,9,1241,13.7
+current,cream guide 8,/serum,13,1637,16.7
+current,serum ideas 9,/guides/b,48,1872,7.7
+current,serum examples 10,/guides/a,9,1021,17.4
+current,skin ideas 11,/cleanser,19,2454,14.7
+current,face for beginners 12,/guides/a,30,1363,10.3
+current,face for beginners 13,/guides/a,17,1313,11.3
+current,serum cost 14,/serum,33,1106,8.3
+current,cream template 15,/guides/a,147,1384,3.3
+current,face ideas 16,/cleanser,7,381,12.1
+current,face near me 17,/serum,230,2514,3.4
+current,skin cost 18,/guides/b,29,2619,10.6
+current,serum guide 19,/serum,3,775,15.7
+current,cream near me 20,/guides/b,116,2565,6.1
+current,skin examples 21,/cleanser,99,2618,5.6
+current,face for beginners 22,/cleanser,243,2301,2.9
+current,skin examples 23,/serum,51,366,2.1
+current,skin reviews 24,/serum,28,2274,10.6
+current,cream cost 25,/serum,19,377,5.2
+current,face reviews 26,/guides/a,33,2530,12.4
+current,skin reviews 27,/serum,17,1859,12.6
+current,face for beginners 28,/cleanser,16,1990,14.4
+current,serum ideas 29,/guides/a,18,2368,16.2
+current,cream for beginners 30,/guides/a,14,706,7.9
+current,cream guide 31,/cleanser,5,547,13.6
+current,cream reviews 32,/guides/b,21,1545,11.8
+current,cream examples 33,/serum,9,1616,15.5
+current,face guide 34,/guides/a,336,2021,1.9
+current,cream reviews 35,/guides/a,29,1582,9.8
+current,cream examples 36,/serum,98,1310,3.9
+current,cream guide 37,/serum,30,2115,9.7
+current,face guide 38,/guides/b,98,1041,4.1
+current,skin near me 39,/serum,26,984,9.2
+current,serum ideas 40,/serum,9,295,7.8
+current,cream ideas 41,/serum,5,702,13.6
+current,skin cost 42,/serum,66,2234,8.1
+current,face for beginners 43,/serum,12,1131,15.1
+current,serum examples 44,/cleanser,3,717,15.4
+current,skin for beginners 45,/guides/a,16,1857,14.4
+current,serum near me 46,/cleanser,269,1563,2.4
+current,skin reviews 47,/guides/b,251,2209,2.9
+current,face guide 48,/serum,37,1266,7.9
+current,skin for beginners 49,/guides/a,15,945,10.4
+current,serum ideas 50,/guides/b,130,2403,5.1
+current,skin cost 51,/serum,123,1790,3.8
+current,serum for beginners 52,/guides/a,40,1565,8.0
+current,serum for beginners 53,/guides/a,112,1660,4.4
+current,face for beginners 54,/serum,22,2127,12.3
+current,face guide 55,/guides/b,49,1648,8.0
+current,skin examples 56,/guides/a,3,684,17.0
+current,skin for beginners 57,/guides/b,57,2023,8.4
+current,face ideas 58,/guides/b,7,1116,16.5
+current,cream cost 59,/guides/b,27,1531,10.2

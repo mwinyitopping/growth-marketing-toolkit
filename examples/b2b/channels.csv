@@ -1,0 +1,7 @@
+channel,expected_cost,max_cost,max_spend,evidence,committed
+Google search,140,300,5000,3,
+LinkedIn Ads,230,300,,2,
+Review sites,95,200,2500,2,1500
+Podcast sponsorship,260,300,,1,
+Meta Ads,410,300,,1,
+Display retargeting,60,300,600,2,

@@ -1,0 +1,15 @@
+page,type,device,visitors,conversions
+/serum,product,desktop,14700,599
+/serum,product,mobile,27300,716
+/cleanser,product,desktop,12600,470
+/cleanser,product,mobile,23400,621
+/sun,product,desktop,10500,414
+/sun,product,mobile,19500,173
+/cream,product,desktop,9800,356
+/cream,product,mobile,18200,494
+/kit,product,desktop,8400,276
+/kit,product,mobile,15600,290
+/mist,product,desktop,315,15
+/mist,product,mobile,585,16
+/balm,product,desktop,245,7
+/balm,product,mobile,455,12

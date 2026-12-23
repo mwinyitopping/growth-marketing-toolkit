@@ -1,0 +1,147 @@
+![Growth Marketing Toolkit: measure what works, decide what to fix, pace the budget](assets/banner.png)
+
+<p align="center">
+  <a href="#the-skills">Skills</a> ·
+  <a href="#how-to-use-this">How to use</a> ·
+  <a href="#try-it-in-two-minutes">Try it</a> ·
+  <a href="docs/guide.md">Guide</a> ·
+  <a href="#limits">Limits</a>
+</p>
+
+# Growth Marketing Toolkit
+
+Eleven skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go. For B2B and B2C.
+
+You bring an export and a question. You get a decision, the numbers under it, and what would change your mind.
+
+## What you get
+
+- **Calculated numbers.** Each skill has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
+- **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
+- **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
+- **Sources.** Rules from Google, OpenAI, the FTC and others link to their own pages, [with the date we read them](shared/facts.md). Everything else is labelled as our opinion, and you can change it.
+
+New here? The [guide](docs/guide.md) starts with your question and tells you which skill and which file.
+
+## The skills
+
+| | Skill | Ask | You get |
+|-|-|-|-|
+| **Measure** | [Measure](skills/growth-measure/SKILL.md) | "Our test is up 9%. Ship it?" | A verdict with its range, and what the platforms overclaim |
+| **Decide** | [Decide](skills/growth-decide/SKILL.md) | "Why did revenue drop?" | The step and segment that broke, and at most three moves |
+| **Budget** | [Pace](skills/growth-pace/SKILL.md) | "Will we land on budget?" | A forecast, and a daily amount per channel |
+| | [Paid media](skills/growth-paid-media/SKILL.md) | "How do we split 30,000 a month?" | The most you can pay per customer, and a plan with targets |
+| **Channels** | [SEO](skills/growth-seo/SKILL.md) | "Which pages should we work on?" | Targets ranked by money, not by search volume |
+| | [GEO](skills/growth-geo/SKILL.md) | "Why does ChatGPT never mention us?" | Who gets named, which crawlers you block, what to change |
+| | [Email](skills/growth-email/SKILL.md) | "What do we send next quarter?" | What each email earns after the people who leave, and a plan |
+| | [Social](skills/growth-social/SKILL.md) | "Is LinkedIn worth our time?" | What brings business, per post and per hour |
+| | [Referrals](skills/growth-referrals/SKILL.md) | "Should we raise the reward?" | Extra customers, not only credited ones |
+| **Convert** | [CRO](skills/growth-cro/SKILL.md) | "Why does this page not convert?" | The page, device or field that loses the most money |
+| | [Copywriting](skills/growth-copy/SKILL.md) | "Rewrite our home page" | Copy where every claim has proof |
+
+## How to use this
+
+You do not write code, and you do not need to learn commands. You install it once, then ask questions in plain words.
+
+### In the Claude app (web or desktop)
+
+Nothing to install on your computer.
+
+1. **Download** [growth-marketing-toolkit.zip](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-marketing-toolkit.zip). Do not unzip it. If your browser unzips it for you (Safari can), zip the folder again.
+2. **Let Claude run code.** In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation". Newer versions call it "Create and edit files".
+3. **Add the toolkit.** Open [Plugins](https://claude.ai/customize/plugins), click **Add**, then **Upload plugin**, and choose the ZIP. If you see **Customize** in the sidebar, Plugins is inside it.
+4. **Start a chat**, attach your export (a CSV works best), and ask. For example: "Here is our ad spend and our budgets. Will we land on budget this month?"
+
+Claude picks the right skill by itself. If it does not, name it: "Use growth-pace."
+
+Claude's help pages say plugins work on every plan. On a Team or Enterprise plan, an owner may have to allow it. [Claude's own instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude), read on 23 December 2026.
+
+**Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
+
+ [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip)
+
+### In Claude Code
+
+```
+/plugin marketplace add mwinyitopping/growth-marketing-toolkit
+/plugin install growth-marketing-toolkit@growth-marketing-toolkit
+```
+
+This runs on your own computer, so you need Python 3.9 or newer there. Check with `python3 --version`. Then open the folder with your exports and ask.
+
+### Why does it mention Python?
+
+Each skill comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
+
+Claude runs it for you. In the app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
+
+### What to bring
+
+| You need | Why |
+|-|-|
+| An export: CSV from your ad platform, analytics, shop or CRM | The skills work on your numbers, not on benchmarks |
+| Your margin, or what a customer is worth | It turns rates into money |
+| One question | "Should we ship this test?" beats "analyze this" |
+
+Messy column names are fine. Take out names, emails and card details first. The [guide](docs/guide.md) lists which file fits which question.
+
+**In the app, keep your decision log.** Files made in one chat do not follow you to the next. If you let Claude log a decision, download `growth-log.csv` and attach it next time. In Claude Code it stays in your folder.
+
+### Connect your accounts (optional)
+
+Exports are enough. If you want Claude to read the numbers itself, Meta and Google have official connectors. We found none for LinkedIn Ads. [Steps for each, and how to keep them from changing anything](docs/connectors.md).
+
+## Try it in two minutes
+
+Download the [sample data](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/sample-data.zip), unzip it, and attach `b2c/checkout-test.csv` to a chat:
+
+> The one page checkout is up 10%. Should we ship it?
+
+A quick look says yes: 3.30% against 3.00%. The calculator says this:
+
+```
+Split check: p = below 0.001. FAILED
+
+VERDICT: DO NOT USE THIS RESULT
+The groups are not the size the split should give. People are being lost or
+counted differently in one version, and those people are rarely typical.
+
+Why it matters: about 3,105 people are missing from One page checkout. If none
+of them would have converted, the lift goes from +10.1% to +3.0%, p-value 0.420.
+```
+
+If you cloned the repository, you can run it without Claude too:
+
+```
+python3 skills/growth-measure/scripts/measure.py read examples/b2c/checkout-test.csv
+```
+
+There are 24 more questions with an [answer key](examples/README.md), for a made-up B2B company and a made-up B2C shop.
+
+## What is fact and what is opinion
+
+| Kind | Example | Where |
+|-|-|-|
+| Someone else's rule | Gmail wants spam complaints under 0.1% | [Dated, with a link](shared/facts.md) |
+| Arithmetic and statistics | Range of a lift | In the scripts. They match SciPy and statsmodels, and 30 automatic tests run them |
+| House rule | Judge a test after two weeks at least | Our opinion. [Change it](docs/guide.md#change-the-rules) |
+
+## Works with
+
+[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) builds and runs Google campaigns. This toolkit decides how much they get, and whether they work. Both use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
+
+## Limits
+
+- It reads exports. The toolkit itself does not connect to your accounts, and it never changes anything live. If you add a platform's connector, that connector may be able to, so [keep approval on](docs/connectors.md#three-rules-before-you-connect).
+- It shows where something broke. The reason often needs a person who knows what changed that week.
+- Outside rules were read on 22 December 2026. Open the link before a big decision.
+- Nothing here is legal advice.
+
+## Contribute
+
+The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`, run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
+
+## Author
+
+Made by [Mwinyi Topping](https://github.com/mwinyitopping), with Claude. [MIT license](LICENSE).
