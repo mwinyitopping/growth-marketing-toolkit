@@ -16,15 +16,17 @@ You bring an export and a question. You get a decision, the numbers under it, an
 
 ## What you get
 
-- **Calculated numbers.** Each skill has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **Calculated numbers.** Each of the eleven has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
 - **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
 - **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
 - **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
 - **Sources.** Rules from Google, OpenAI, the FTC and others link to their own pages, [with the date we read them](shared/facts.md). Everything else is labelled as our opinion, and you can change it.
 
-New here? The [guide](docs/guide.md) starts with your question and tells you which skill and which file.
+Not sure where to begin? The [guide](docs/guide.md) starts with your question and tells you which skill and which file.
 
 ## The skills
+
+New here? Start with [Business setup](skills/business-setup/SKILL.md). You describe the business once, and every skill below reads it. [How it works](#describe-your-business-once-optional).
 
 | | Skill | Ask | You get |
 |-|-|-|-|
@@ -59,7 +61,7 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 **Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
- [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip)
+ [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -70,9 +72,67 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 This runs on your own computer, so you need Python 3.9 or newer there. Check with `python3 --version`. Then open the folder with your exports and ask.
 
+### In Codex, Microsoft Copilot or Gemini
+
+The skills use the open SKILL.md format, which these apps read too. The steps come from each company's own help pages, read on 23 December 2026.
+
+<details>
+<summary><b>Codex</b>: the whole toolkit at once</summary>
+
+1. Open a terminal and paste these two lines. They need the [Codex CLI](https://github.com/openai/codex).
+
+   ```
+   codex plugin marketplace add mwinyitopping/growth-marketing-toolkit
+   codex plugin add growth-marketing-toolkit@growth-marketing-toolkit
+   ```
+
+2. Restart Codex or the ChatGPT desktop app.
+3. Open the folder with your exports and ask. To name a skill, type `$` in the CLI or `@` in the app, then pick it.
+
+The scripts run on your own computer, so you need Python 3.9 or newer. OpenAI says its IDE extension does not support plugins. Sources: [plugins](https://learn.chatgpt.com/docs/plugins), [adding a marketplace](https://developers.openai.com/plugins/build/plugins), [skills](https://learn.chatgpt.com/docs/build-skills).
+
+</details>
+
+<details>
+<summary><b>Microsoft Copilot</b>: one skill at a time, Premium only</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. In Copilot, open **Home**, right-click **Agents**, and choose **More agents**.
+3. Open **Add**, choose **Upload skill**, and pick the ZIP.
+4. Check the name and description, then save.
+5. Start a chat, pick the skill under Agents & Skills, attach your export, and ask.
+
+Microsoft says skills need Microsoft Copilot (Premium). It accepts Python scripts, without internet access. You also need permission to open Agents & Skills, so ask your admin if you do not see it. Sources: [adding skills](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot), [what scripts can do](https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills).
+
+</details>
+
+<details>
+<summary><b>Gemini</b>: one skill at a time</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. On [gemini.google.com](https://gemini.google.com), open **Customize**, then **Skills**.
+3. Click **Create**, then **Upload**. Pick the ZIP, click **Open**, then **Upload**.
+4. Review it and click **Create**.
+5. In a chat, type `/`, pick the skill, attach your export, and ask.
+
+Google says you must be 18 or over and signed in. It says scripts can run, but not ones that need the internet. Sources: [bringing skills from other apps](https://support.google.com/gemini/answer/18977944), [using skills](https://support.google.com/gemini/answer/17094296).
+
+</details>
+
+<details>
+<summary><b>Downloads for Copilot and Gemini</b></summary>
+
+These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
+
+[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+
+</details>
+
+**Check the numbers.** When a skill uses a script, ask: "Did the script run? Paste its raw output." If it did not run, do not rely on the numbers. Attach `about-business.md` to each new chat, unless the app works in your folder.
+
 ### Why does it mention Python?
 
-Each skill comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
+Every skill except Business setup comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
 
 Claude runs it for you. In the app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
 
@@ -87,6 +147,15 @@ Claude runs it for you. In the app it runs on Claude's side. The calculators wor
 Messy column names are fine. Take out names, emails and card details first. The [guide](docs/guide.md) lists which file fits which question.
 
 **In the app, keep your decision log.** Files made in one chat do not follow you to the next. If you let Claude log a decision, download `growth-log.csv` and attach it next time. In Claude Code it stays in your folder.
+
+### Describe your business once (optional)
+
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
+
+- **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
+- **In Claude Code,** it stays in your folder. Start Claude in that folder.
+
+What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your accounts (optional)
 
@@ -129,7 +198,7 @@ There are 24 more questions with an [answer key](examples/README.md), for a made
 
 ## Works with
 
-[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) builds and runs Google campaigns. This toolkit decides how much they get, and whether they work. Both use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
+[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) build and run the campaigns on each platform. This toolkit decides how much they get, and whether they work. All four use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
 
 ## Limits
 
@@ -140,7 +209,7 @@ There are 24 more questions with an [answer key](examples/README.md), for a made
 
 ## Contribute
 
-The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`, run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
+The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. Then run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
 
 ## Author
 

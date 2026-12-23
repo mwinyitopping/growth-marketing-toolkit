@@ -4,6 +4,8 @@ Three small formats connect the skills. [google-ads-toolkit](https://github.com/
 
 Nothing here is required by a platform. These are house formats.
 
+There is also one page about the business, `about-business.md`. The [setup skill](../skills/business-setup/SKILL.md) holds its format.
+
 ## 1. Campaign names
 
 ```
@@ -79,5 +81,6 @@ The levels are explained in [evidence-and-risk.md](../shared/evidence-and-risk.m
 
 1. Make `skills/your-skill/SKILL.md` with a `name` and a `description` that says when to use it.
 2. Run `./sync-shared.sh`. It copies the log, the calculator library, the scales and the dated facts into your skill.
-3. End your skill with a log step, so its decisions show up with the rest.
-4. Add a sample file with a known problem in it, and a test that checks your skill finds it. See `tests/`.
+3. Copy the line about `about-business.md` from another skill, so yours reads the business file too.
+4. End your skill with a log step, so its decisions show up with the rest.
+5. Add a sample file with a known problem in it, and a test that checks your skill finds it. See `tests/`.

@@ -54,16 +54,18 @@ The skills ask, or work it out from your data. What changes:
 
 ## Make Claude better with context
 
-Put a short `about.md` in your folder. It saves you from answering the same questions:
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page that every skill reads:
 
-```
-What we sell, to whom, and the price
-Gross margin
-What a customer is worth in the first year
-How long a sale takes
-Brand names, with common misspellings
-Who approves budgets, prices and public claims
-```
+- What you sell, to whom, and the price
+- Gross margin, and what a customer is worth in the first year
+- How many leads become customers, and how long a sale takes
+- Your main goal, your ad budget, and what counts as a result
+- Brand names, with common misspellings
+- Who approves budgets, prices and public claims
+
+Each figure carries the date it was checked. Claude points out figures over 90 days old, and what you say in the chat always wins. "Our margin is now 62%, update the business file" changes that one line.
+
+In the Claude app you have to bring the file to each new chat, or keep it in a project. [How to do both](../README.md#describe-your-business-once-optional).
 
 ## The decision log
 

@@ -9,6 +9,8 @@ Write copy people can trust and would want to read. No claim without proof, and 
 
 The script needs Python 3.9 or newer and nothing else. `SKILL` below means the folder this file is in. Run it from the folder that holds the user's files. If Python is not available, say so, and do not work out statistics by hand.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Before writing
 
 Find out who is reading and what they just did, what stops them, what only this company can truthfully say, and what proof there is. Customers' own words from reviews, calls and tickets beat anything you invent. If something is missing, write with a marked gap like `[average setup time]`. Never invent a number, customer, quote, award, deadline or stock level.

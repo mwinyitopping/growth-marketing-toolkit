@@ -9,6 +9,8 @@ Will the budget land where it should, and is any of it going to the wrong place?
 
 The script needs Python 3.9 or newer and nothing else. `SKILL` below means the folder this file is in. Run it from the folder that holds the user's files. If Python is not available, say so, and do not work out statistics by hand.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Get the numbers
 
 1. Turn the exports into one spend file. Use `--channel-column` if the file already names the channel, or `--channel "Google Ads"` for one platform's export, with `--append` for the next one. Keep the campaign column if there is one.

@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 /growth-log.csv
 /growth-settings.json
+/about-business.md

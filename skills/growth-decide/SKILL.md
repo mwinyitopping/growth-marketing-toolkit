@@ -9,6 +9,8 @@ Turn "numbers are down" into one main cause and a short list of things to do. Th
 
 The script needs Python 3.9 or newer and nothing else. `SKILL` below means the folder this file is in. Run it from the folder that holds the user's files. If Python is not available, say so, and do not work out statistics by hand.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Get the numbers
 
 One row per period, segment and funnel stage. Ask for channel, plan, country or device, because that is where the answer usually is.

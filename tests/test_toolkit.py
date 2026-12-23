@@ -13,6 +13,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "shared"))
@@ -292,7 +293,7 @@ class Log(Case):
 
 class Package(unittest.TestCase):
     def test_shared_files_match(self):
-        for folder in glob.glob(os.path.join(ROOT, "skills/*/")):
+        for folder in glob.glob(os.path.join(ROOT, "skills/growth-*/")):
             for name, place in (("growth_common.py", "scripts"), ("growth_log.py", "scripts"),
                                 ("facts.md", "references"), ("evidence-and-risk.md", "references")):
                 self.assertTrue(filecmp.cmp(os.path.join(ROOT, "shared", name), os.path.join(folder, place, name), False),
@@ -300,7 +301,7 @@ class Package(unittest.TestCase):
 
     def test_skills_are_complete(self):
         found = glob.glob(os.path.join(ROOT, "skills/*/SKILL.md"))
-        self.assertEqual(len(found), 11)
+        self.assertEqual(len(found), 12)
         for path in found:
             with open(path, encoding="utf-8") as handle:
                 text = handle.read()
@@ -309,15 +310,40 @@ class Package(unittest.TestCase):
             self.assertRegex(text.split("\n")[2], r'^description: "[^"]+"$', f"{path}: quote the description, or a colon in it breaks the header")
             for script in re.findall(r"SKILL/scripts/(\w+\.py)", text):
                 self.assertTrue(os.path.exists(os.path.join(os.path.dirname(path), "scripts", script)), f"{path}: {script}")
+            if name == "business-setup":
+                continue
             for part in ("## Log the decision", "## B2B and B2C", "## Limits"):
                 self.assertIn(part, text, path)
+
+    def test_gemini_and_copilot_zips(self):
+        """Both apps want SKILL.md at the top level of the ZIP."""
+        import zipfile
+        root = Path(ROOT)
+        for skill in root.glob("skills/*/SKILL.md"):
+            self.assertLess(len(skill.read_text(encoding="utf-8")), 20000, skill)
+            with zipfile.ZipFile(root / "downloads/gemini-copilot" / f"{skill.parent.name}.zip") as archive:
+                self.assertEqual(archive.read("SKILL.md"), skill.read_bytes())
+
+    def test_business_file(self):
+        """Every skill reads the business file with the same words, and only the setup skill writes it."""
+        lines = set()
+        for path in Path(ROOT).glob("skills/*/SKILL.md"):
+            text = path.read_text(encoding="utf-8")
+            if path.parent.name == "business-setup":
+                self.assertEqual([p.name for p in path.parent.iterdir()], ["SKILL.md"])
+                continue
+            found = [line for line in text.split("\n") if "about-business.md" in line]
+            self.assertEqual(len(found), 1, path)
+            self.assertLess(text.index(found[0]), text.index("\n## "), path)
+            lines.add(found[0])
+        self.assertEqual(len(lines), 1)
 
     def test_downloads_are_up_to_date_and_work(self):
         """Each ZIP must match the skills, open to one folder, and hold a calculator that runs from somewhere else."""
         run = subprocess.run([sys.executable, os.path.join(ROOT, "build-zips.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(run.returncode, 0, run.stderr)
         zips = glob.glob(os.path.join(ROOT, "downloads/*.zip"))
-        self.assertEqual(len(zips), 13)
+        self.assertEqual(len(zips), 14)
         for path in zips:
             with tempfile.TemporaryDirectory() as away, zipfile.ZipFile(path) as archive:
                 self.assertEqual({n.split("/")[0] for n in archive.namelist()}, {os.path.basename(path)[:-4]})
