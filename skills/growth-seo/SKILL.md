@@ -9,6 +9,8 @@ Pick the few pages worth work. Most SEO lists are sorted by search volume, which
 
 The script needs Python 3.9 or newer and nothing else. `SKILL` below means the folder this file is in. Run it from the folder that holds the user's files. If Python is not available, say so, and do not work out statistics by hand.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Data
 
 From Search Console, Performance, Search results: queries **with their pages**, clicks, impressions and position. The normal export gives queries and pages in separate tables, which cannot be joined afterwards. Use the API, the Looker Studio connector, or filter one page at a time for the pages that matter.

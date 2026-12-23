@@ -9,6 +9,8 @@ Organic only. Paid social belongs to growth-paid-media. The question is which po
 
 The script needs Python 3.9 or newer and nothing else. `SKILL` below means the folder this file is in. Run it from the folder that holds the user's files. If Python is not available, say so, and do not work out statistics by hand.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Get the numbers
 
 One row per post: `date,platform,topic,format,impressions,engagements,clicks,signups`. `signups` is whatever counts as business: orders, enquiries, trials. If they have no topics, tag them yourself and show the tags.

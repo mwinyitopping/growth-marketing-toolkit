@@ -3,6 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 for skill in skills/*/; do
+  [ "$skill" = skills/business-setup/ ] && continue  # it needs no shared files
   mkdir -p "$skill/scripts" "$skill/references"
   cp shared/growth_common.py shared/growth_log.py "$skill/scripts/"
   cp shared/evidence-and-risk.md shared/facts.md "$skill/references/"

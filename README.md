@@ -16,15 +16,17 @@ You bring an export and a question. You get a decision, the numbers under it, an
 
 ## What you get
 
-- **Calculated numbers.** Each skill has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **Calculated numbers.** Each of the eleven has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
 - **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
 - **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
 - **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
 - **Sources.** Rules from Google, OpenAI, the FTC and others link to their own pages, [with the date we read them](shared/facts.md). Everything else is labelled as our opinion, and you can change it.
 
-New here? The [guide](docs/guide.md) starts with your question and tells you which skill and which file.
+Not sure where to begin? The [guide](docs/guide.md) starts with your question and tells you which skill and which file.
 
 ## The skills
+
+New here? Start with [Business setup](skills/business-setup/SKILL.md). You describe the business once, and every skill below reads it. [How it works](#describe-your-business-once-optional).
 
 | | Skill | Ask | You get |
 |-|-|-|-|
@@ -59,7 +61,7 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 **Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
- [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip)
+ [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -72,7 +74,7 @@ This runs on your own computer, so you need Python 3.9 or newer there. Check wit
 
 ### Why does it mention Python?
 
-Each skill comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
+Every skill except Business setup comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
 
 Claude runs it for you. In the app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
 
@@ -87,6 +89,15 @@ Claude runs it for you. In the app it runs on Claude's side. The calculators wor
 Messy column names are fine. Take out names, emails and card details first. The [guide](docs/guide.md) lists which file fits which question.
 
 **In the app, keep your decision log.** Files made in one chat do not follow you to the next. If you let Claude log a decision, download `growth-log.csv` and attach it next time. In Claude Code it stays in your folder.
+
+### Describe your business once (optional)
+
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
+
+- **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
+- **In Claude Code,** it stays in your folder. Start Claude in that folder.
+
+What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your accounts (optional)
 
@@ -140,7 +151,7 @@ There are 24 more questions with an [answer key](examples/README.md), for a made
 
 ## Contribute
 
-The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`, run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
+The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. Then run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
 
 ## Author
 
