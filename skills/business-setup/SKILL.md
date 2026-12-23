@@ -68,5 +68,5 @@ What the user says now wins over this file. No passwords or customer data here.
 
 ## Tell them how to use it next time
 
-- **Claude app:** give them the file to download. It does not follow them to the next chat. They can attach it each time, or create a project, add the file to its project knowledge, and start their chats there. After a change, they replace the old copy. Anyone they share the project with can read it.
-- **Claude Code, or a folder Claude works in:** save it in the folder with their exports and start there next time. If that folder is a git repository, offer to add the file to `.gitignore`, because it holds margins and budgets.
+- **In a chat app:** give them the file to download. In most apps, Claude included, it does not follow them to the next chat, so they attach it each time. In the Claude app they can also create a project, add the file to its project knowledge, and start their chats there. After a change, they replace the old copy. Anyone they share it with can read it.
+- **In a folder you work in,** as in Claude Code: save it in the folder with their exports and start there next time. If that folder is a git repository, offer to add the file to `.gitignore`, because it holds margins and budgets.

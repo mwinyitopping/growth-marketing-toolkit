@@ -92,7 +92,7 @@ Messy column names are fine. Take out names, emails and card details first. The 
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -140,7 +140,7 @@ There are 24 more questions with an [answer key](examples/README.md), for a made
 
 ## Works with
 
-[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) builds and runs Google campaigns. This toolkit decides how much they get, and whether they work. Both use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
+[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) build and run the campaigns on each platform. This toolkit decides how much they get, and whether they work. All four use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
 
 ## Limits
 
