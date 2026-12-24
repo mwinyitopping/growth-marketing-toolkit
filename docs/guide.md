@@ -24,18 +24,21 @@ You need one question and one file. Ten minutes is enough.
 | I need copy we can stand behind | [Copywriting](../skills/growth-copy/SKILL.md) | Facts with their sources |
 | Is social worth our time? | [Social](../skills/growth-social/SKILL.md) | One row per post, with orders or signups if you have them |
 | Should we pay for referrals? | [Referrals](../skills/growth-referrals/SKILL.md) | New customers per month, and how many were referred |
+| New signups never get going | [Onboarding](../skills/growth-onboarding/SKILL.md) | One row per signup, with the date of each setup step |
+| Customers leave, or do not buy again | [Retention](../skills/growth-retention/SKILL.md) | Start and end dates per customer, or an order export |
+| Should we contact companies that do not know us? | [Outbound](../skills/growth-outbound/SKILL.md) | How many companies fit, what a customer is worth, and past results if you have them |
 
 No export yet? Ask anyway. The skill says what it can judge without data, and what to start tracking.
 
 ## Your first month
 
-Do not start with all twelve. This order works because each step makes the next one safer.
+Do not start with all fifteen. This order works because each step makes the next one safer.
 
 | Week | Do | Why now |
 |-|-|-|
 | 1 | Check your numbers with Measure (`trust`) | Moving budget on wrong numbers makes things worse |
 | 1 | Run Decide on the last two periods | Finds the one thing that moved your result |
-| 2 | Use the skill that owns that problem: CRO, SEO, Email or Paid media | One fix, done well |
+| 2 | Use the skill that owns that problem: CRO, SEO, Email, Onboarding, Retention or Paid media | One fix, done well |
 | 2 | Log it with a number and a date | Otherwise nobody checks |
 | 3 | Run Pace | Mid month is when you can still steer |
 | 4 | Read what is due in the log | Keep, stop, or run longer |

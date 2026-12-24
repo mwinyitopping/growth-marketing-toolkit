@@ -24,6 +24,10 @@ Attach the file to a chat and ask the question in plain words. In Claude Code, o
 | `referral-months.csv` | Should we raise the reward? The program started on 1 July 2026. | Not yet. 55 customers are credited, but the total rose by only 7. |
 | `sources/`, `quotes.csv`, `angles.csv` | Which angle should we run first? | Late invoice errors: five people, with proof and an offer. Slow month end has no proof yet. The dispute angle is one loud person. One quote was tidied up, one is the salesperson talking, and the proof for the dispute angle expired in `facts.csv`. |
 | `idea-spend.csv`, `idea-customers.csv` | Which idea brings customers? Margin 70%. | `idea002`, though `idea001` brings more leads. `idea003` has too few customers to judge, and 4 of 29 customers have no ID. |
+| `signups.csv` | Where do new signups stop, and what should we fix? The steps are connected_carrier, first_audit and invited_finance. Today is 8 December 2026. | Connecting a carrier. 74% did it until August, 47% since September, so something changed. Companies that run a first audit stay more often, but that alone does not prove the audit is why. |
+| `customers.csv` | Money lost to churn jumped to 8.6% in October. What happened? Margin 70%. Today is 8 December 2026. | One account of 6,900 a month. The share of customers lost fell that month. About a third of recent losses are failed payments, and Starter customers leave fastest, mostly in the first two months. |
+| `outbound.csv` | Which outreach should we do more of? An hour costs 45, a customer is worth 9,000 at 70% margin, and 20% of meetings close. | New logistics directors. Carrier rate change is too close to call against it. The bought list must stop: 8.5% bounced and 0.35% pressed spam. "Quick question" gets the most replies and few meetings. |
+| `contacts.csv`, `stop.csv`, `customer-domains.csv` | Can we start contacting this list? | Not all of it. 6 of 60 must go: 3 said stop, 2 are customers, 1 is there twice. 16 are on hold, 11 of them because they share one empty reason. |
 | `draft.md`, `facts.csv` | Can we publish this? | No. 4.2% has no proof (the fact says 2.4%), and the proof for 60% expired. |
 
 ## B2C
@@ -42,6 +46,7 @@ Attach the file to a chat and ask the question in plain words. In Claude Code, o
 | `headline-versions.csv` | Are these worth testing? 9,000 visitors a week, 3% buy. | None is ready. A is the same idea in other words, and C changes two things. |
 | `social-posts.csv` | What should we post more of? | Routine demos. Memes get the views and few signups. |
 | `referral-orders.csv` | Which rewards should we hold? | 4 of 10 need a look, and one person sent half of them. |
+| `orders.csv` | How do we get more second orders? Today is 8 December 2026. | People who start with the cleanser come back most: 40% within 90 days, against 24% for sunscreen. Half of returning customers are back within 50 days. 502 customers are too new to judge. |
 | `draft.md`, `facts.csv` | Can we publish this? | No. 47% should be 27%, 4.8 should be 4.6, and "Only 9 left" has no proof. |
 
 The tests in [`tests/`](../tests/test_toolkit.py) check that the calculators find these.
