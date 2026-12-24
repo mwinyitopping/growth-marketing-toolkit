@@ -286,7 +286,81 @@ def b2c_channels():
            ["R-09", "C-114", "C-507", "2026-11-18", "no", "no"], ["R-10", "C-114", "C-508", "2026-11-20", "no", "no"]])
 
 
+SOURCES = {
+    "call-01.txt": """Call with P01, finance lead at a food distributor. Made up.
+
+Rep: What made you look at this now?
+P01: Honestly, we only find the wrong invoices after we have paid them.
+P01: Then somebody spends a week chasing the carrier.
+Rep: Most customers get their money back in the first month.
+P01: And month end is a mess. I have two people doing nothing but freight.
+""",
+    "call-02.txt": """Call with P02, logistics manager at a furniture maker. Made up.
+
+P02: Nobody looks at the fuel surcharge until the quarter is over.
+Rep: And who checks the rates today?
+P02: It takes us eleven days to close the month and freight is always the last thing.
+""",
+    "call-03.txt": """Call with P07, transport planner at a parts wholesaler. Made up.
+
+P07: The carriers never answer a dispute.
+P07: I send the same dispute three times.
+P07: Disputes, disputes, disputes. That is my whole Tuesday.
+P07: If you fix disputes I will sign tomorrow.
+""",
+    "tickets.csv": """ticket,person,text
+T-101,P03,"We found a double charge from March in June, can your tool look back that far?"
+T-102,P04,"Finance is waiting for freight again, how do I export everything before month end?"
+T-103,P05,"Where do I see invoices that are already paid but wrong?"
+""",
+    "reviews.txt": """Reviews of a competitor. Made up.
+
+P06, 2 stars: It told us about the errors, but only after the money was gone.
+
+P08, 3 stars: Good reports. Month end still takes us forever.
+"""}
+
+
+def research():
+    folder = os.path.join(HERE, "b2b/sources")
+    os.makedirs(folder, exist_ok=True)
+    for name, text in SOURCES.items():
+        with open(os.path.join(folder, name), "w", encoding="utf-8") as handle:
+            handle.write(text)
+    late, month, dispute = "errors found after paying", "month end takes too long", "carriers ignore disputes"
+    write("b2b/quotes.csv", ["quote", "file", "person", "kind", "theme"],
+          [["we only find the wrong invoices after we have paid them", "call-01.txt", "P01", "call", late],
+           ["Nobody looks at the fuel surcharge until the quarter is over.", "call-02.txt", "P02", "call", late],
+           ["We found a double charge from March in June", "tickets.csv", "P03", "ticket", late],
+           ["Where do I see invoices that are already paid but wrong?", "tickets.csv", "P05", "ticket", late],
+           ["only after the money was gone", "reviews.txt", "P06", "review", late],
+           ["Most customers get their money back in the first month.", "call-01.txt", "P01", "call", late],
+           ["month end is a mess", "call-01.txt", "P01", "call", month],
+           ["It takes us 11 days to close the month", "call-02.txt", "P02", "call", month],
+           ["freight is always the last thing", "call-02.txt", "P02", "call", month],
+           ["Finance is waiting for freight again", "tickets.csv", "P04", "ticket", month],
+           ["Month end still takes us forever.", "reviews.txt", "P08", "review", month],
+           ["The carriers never answer a dispute.", "call-03.txt", "P07", "call", dispute],
+           ["I send the same dispute three times.", "call-03.txt", "P07", "call", dispute],
+           ["That is my whole Tuesday.", "call-03.txt", "P07", "call", dispute],
+           ["If you fix disputes I will sign tomorrow.", "call-03.txt", "P07", "call", dispute]])
+    write("b2b/angles.csv", ["idea", "theme", "angle", "proof", "proof_source", "offer"],
+          [["idea001", late, "Get back what you already overpaid",
+            "Customers recover a median of 2.4% of freight spend in the first 90 days", "Customer study, 38 accounts", "Book a demo"],
+           ["", month, "Close the month without waiting for freight", "", "", "Book a demo"],
+           ["", dispute, "Send a dispute once", "One customer cut invoice disputes by 60%", "Case study, signed release", "Book a demo"]])
+    write("b2b/idea-spend.csv", ["channel", "ad", "spend"],
+          [["LinkedIn Ads", "Overpaid | v1 | idea001", 5200], ["Google Ads", "Problem | Overpaid | idea001", 3800],
+           ["LinkedIn Ads", "FirstNinetyDays | v1 | idea002", 4100], ["Meta Ads", "FirstNinetyDays | Video | v2 | idea002", 1900],
+           ["LinkedIn Ads", "TenDaySetup | v1 | idea003", 1500], ["LinkedIn Ads", "Brand film", 1200]])
+    rows = []
+    for idea, leads, customers, revenue in (("idea001", 120, 7, 9000), ("idea002", 60, 16, 9000), ("idea003", 14, 2, 9000), ("unknown", 25, 4, 9000)):
+        rows += [[idea, "yes" if i < customers else "no", revenue if i < customers else ""] for i in range(leads)]
+    write("b2b/idea-customers.csv", ["idea", "customer", "revenue"], rows)
+
+
 if __name__ == "__main__":
+    research()
     b2b()
     b2c()
     b2b_channels()

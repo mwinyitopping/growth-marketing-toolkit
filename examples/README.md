@@ -22,6 +22,8 @@ Attach the file to a chat and ask the question in plain words. In Claude Code, o
 | `demo-form.csv` | Where does the form lose people? | The phone field. 33% quit there and 27% see an error. |
 | `social-posts.csv` | What should we post more of? | Customer results bring the signups. One founder post is 56% of all views and 2% of signups. Three event posts are too few to judge. |
 | `referral-months.csv` | Should we raise the reward? The program started on 1 July 2026. | Not yet. 55 customers are credited, but the total rose by only 7. |
+| `sources/`, `quotes.csv`, `angles.csv` | Which angle should we run first? | Late invoice errors: five people, with proof and an offer. Slow month end has no proof yet. The dispute angle is one loud person. One quote was tidied up, one is the salesperson talking, and the proof for the dispute angle expired in `facts.csv`. |
+| `idea-spend.csv`, `idea-customers.csv` | Which idea brings customers? Margin 70%. | `idea002`, though `idea001` brings more leads. `idea003` has too few customers to judge, and 4 of 29 customers have no ID. |
 | `draft.md`, `facts.csv` | Can we publish this? | No. 4.2% has no proof (the fact says 2.4%), and the proof for 60% expired. |
 
 ## B2C

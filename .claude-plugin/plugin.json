@@ -1,8 +1,8 @@
 {
   "name": "growth-marketing-toolkit",
-  "version": "0.10.0",
-  "description": "Eleven Claude skills for growth marketers, B2B and B2C. Each has a calculator, and all of them share one decision log. Plus a short setup skill, so you describe the business once.",
+  "version": "0.11.0",
+  "description": "Twelve Claude skills for growth marketers, B2B and B2C. Each has a calculator, and all of them share one decision log. Plus a short setup skill, so you describe the business once.",
   "author": { "name": "Mwinyi Topping" },
   "license": "MIT",
-  "keywords": ["growth-marketing", "ab-testing", "seo", "geo", "cro", "email-marketing", "paid-media", "budget-pacing"]
+  "keywords": ["growth-marketing", "customer-research", "ab-testing", "seo", "geo", "cro", "email-marketing", "paid-media", "budget-pacing"]
 }

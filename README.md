@@ -10,13 +10,13 @@
 
 # Growth Marketing Toolkit
 
-Eleven skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go. For B2B and B2C.
+Twelve skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go, what should we say. For B2B and B2C.
 
 You bring an export and a question. You get a decision, the numbers under it, and what would change your mind.
 
 ## What you get
 
-- **Calculated numbers.** Each of the eleven has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **Calculated numbers.** Each of the twelve has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
 - **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
 - **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
 - **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
@@ -39,6 +39,7 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 | | [Email](skills/growth-email/SKILL.md) | "What do we send next quarter?" | What each email earns after the people who leave, and a plan |
 | | [Social](skills/growth-social/SKILL.md) | "Is LinkedIn worth our time?" | What brings business, per post and per hour |
 | | [Referrals](skills/growth-referrals/SKILL.md) | "Should we raise the reward?" | Extra customers, not only credited ones |
+| **Message** | [Research](skills/growth-research/SKILL.md) | "What do customers say we should talk about?" | Exact quotes, checked, each matched to proof and an offer |
 | **Convert** | [CRO](skills/growth-cro/SKILL.md) | "Why does this page not convert?" | The page, device or field that loses the most money |
 | | [Copywriting](skills/growth-copy/SKILL.md) | "Rewrite our home page" | Copy where every claim has proof |
 
@@ -61,7 +62,7 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 **Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
- [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
+ [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -124,7 +125,7 @@ Google says you must be 18 or over and signed in. It says scripts can run, but n
 
 These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
 
-[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
 
 </details>
 
@@ -150,7 +151,7 @@ Messy column names are fine. Take out names, emails and card details first. The 
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -186,19 +187,23 @@ If you cloned the repository, you can run it without Claude too:
 python3 skills/growth-measure/scripts/measure.py read examples/b2c/checkout-test.csv
 ```
 
-There are 24 more questions with an [answer key](examples/README.md), for a made-up B2B company and a made-up B2C shop.
+There are 26 more questions with an [answer key](examples/README.md), for a made-up B2B company and a made-up B2C shop.
+
+## Follow one idea from ad to customer
+
+An ad, an email and a page about the same idea usually have three different names. Give the idea one ID, such as `idea014`, and put it in the link, the ad name, the form and the CRM. [The setup page](shared/campaign-id.md) has the steps for Google, LinkedIn and Meta, and for HubSpot, Typeform, Calendly, Contact Form 7, WPForms and Marketo Engage. Then ask: "Which idea brings customers, and what does each one cost?"
 
 ## What is fact and what is opinion
 
 | Kind | Example | Where |
 |-|-|-|
 | Someone else's rule | Gmail wants spam complaints under 0.1% | [Dated, with a link](shared/facts.md) |
-| Arithmetic and statistics | Range of a lift | In the scripts. They match SciPy and statsmodels, and 30 automatic tests run them |
+| Arithmetic and statistics | Range of a lift | In the scripts. They match SciPy and statsmodels, and 39 automatic tests run them |
 | House rule | Judge a test after two weeks at least | Our opinion. [Change it](docs/guide.md#change-the-rules) |
 
 ## Works with
 
-[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) build and run the campaigns on each platform. This toolkit decides how much they get, and whether they work. All four use the same campaign names. The [shared formats](docs/formats.md) let any other ad platform join.
+[google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit) build and run the campaigns on each platform. This toolkit decides how much they get, and whether they work. All four use the same campaign names and campaign IDs. The [shared formats](docs/formats.md) let any other ad platform join.
 
 ## Limits
 
@@ -209,7 +214,7 @@ There are 24 more questions with an [answer key](examples/README.md), for a made
 
 ## Contribute
 
-The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. Then run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
+The most useful thing you can send is a case where a skill got it wrong, with made-up numbers. To add a skill, follow [these steps](docs/formats.md#adding-your-own-skill). Edit shared files in `shared/`. `skills/business-setup`, `shared/campaign-id.md` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. Then run `./sync-shared.sh`, then `python3 build-zips.py`, then `python3 -m unittest discover tests`. If you change the wording of a skill, run the sample questions again.
 
 ## Author
 

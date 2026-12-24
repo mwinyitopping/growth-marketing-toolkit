@@ -19,6 +19,8 @@ You need one question and one file. Ten minutes is enough.
 | ChatGPT never mentions us | [GEO](../skills/growth-geo/SKILL.md) | Your robots.txt, and 10 to 20 questions buyers ask |
 | This page does not convert | [CRO](../skills/growth-cro/SKILL.md) | Visitors and conversions by page and device, or a screenshot |
 | What should we email, and to whom? | [Email](../skills/growth-email/SKILL.md) | Results per email and audience |
+| What should our campaigns say? | [Research](../skills/growth-research/SKILL.md) | Call notes, reviews or tickets as text, without names |
+| Which campaign idea brings customers? | [Measure](../skills/growth-measure/SKILL.md) | Spend by ad, and leads or orders, both with a [campaign ID](formats.md#4-campaign-ids) |
 | I need copy we can stand behind | [Copywriting](../skills/growth-copy/SKILL.md) | Facts with their sources |
 | Is social worth our time? | [Social](../skills/growth-social/SKILL.md) | One row per post, with orders or signups if you have them |
 | Should we pay for referrals? | [Referrals](../skills/growth-referrals/SKILL.md) | New customers per month, and how many were referred |
@@ -27,7 +29,7 @@ No export yet? Ask anyway. The skill says what it can judge without data, and wh
 
 ## Your first month
 
-Do not start with all eleven. This order works because each step makes the next one safer.
+Do not start with all twelve. This order works because each step makes the next one safer.
 
 | Week | Do | Why now |
 |-|-|-|
@@ -62,6 +64,7 @@ Ask Claude: "Set up my business file." It asks a few questions and writes `about
 - Your main goal, your ad budget, and what counts as a result
 - Brand names, with common misspellings
 - Who approves budgets, prices and public claims
+- A few pieces you liked and rejected, with the reason
 
 Each figure carries the date it was checked. Claude points out figures over 90 days old, and what you say in the chat always wins. "Our margin is now 62%, update the business file" changes that one line.
 
