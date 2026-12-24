@@ -10,13 +10,13 @@
 
 # Growth Marketing Toolkit
 
-Twelve skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go, what should we say. For B2B and B2C.
+Fifteen skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go, what should we say, why do customers leave. For B2B and B2C.
 
 You bring an export and a question. You get a decision, the numbers under it, and what would change your mind.
 
 ## What you get
 
-- **Calculated numbers.** Each of the twelve has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **Calculated numbers.** Each of the fifteen has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
 - **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
 - **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
 - **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
@@ -39,9 +39,12 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 | | [Email](skills/growth-email/SKILL.md) | "What do we send next quarter?" | What each email earns after the people who leave, and a plan |
 | | [Social](skills/growth-social/SKILL.md) | "Is LinkedIn worth our time?" | What brings business, per post and per hour |
 | | [Referrals](skills/growth-referrals/SKILL.md) | "Should we raise the reward?" | Extra customers, not only credited ones |
+| | [Outbound](skills/growth-outbound/SKILL.md) | "Should we do cold email?" | What a meeting costs, a checked list, and messages with a real reason |
 | **Message** | [Research](skills/growth-research/SKILL.md) | "What do customers say we should talk about?" | Exact quotes, checked, each matched to proof and an offer |
 | **Convert** | [CRO](skills/growth-cro/SKILL.md) | "Why does this page not convert?" | The page, device or field that loses the most money |
 | | [Copywriting](skills/growth-copy/SKILL.md) | "Rewrite our home page" | Copy where every claim has proof |
+| **Keep** | [Onboarding](skills/growth-onboarding/SKILL.md) | "Why do new signups never get going?" | The step where they stop, and how to remove it |
+| | [Retention](skills/growth-retention/SKILL.md) | "Why is churn up?" | Who leaves, when and what it costs, and what to do first |
 
 ## How to use this
 
@@ -62,7 +65,7 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 **Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
- [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
+ [Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-referrals.zip) · [Outbound](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-outbound.zip) · [Onboarding](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-onboarding.zip) · [Retention](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/growth-retention.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -125,7 +128,7 @@ Google says you must be 18 or over and signed in. It says scripts can run, but n
 
 These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
 
-[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+[Measure](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-measure.zip) · [Decide](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-decide.zip) · [Pace](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-pace.zip) · [Paid media](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-paid-media.zip) · [SEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-seo.zip) · [GEO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-geo.zip) · [Research](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-research.zip) · [CRO](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-cro.zip) · [Email](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-email.zip) · [Copywriting](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-copy.zip) · [Social](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-social.zip) · [Referrals](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-referrals.zip) · [Outbound](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-outbound.zip) · [Onboarding](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-onboarding.zip) · [Retention](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/growth-retention.zip) · [Business setup](https://github.com/mwinyitopping/growth-marketing-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
 
 </details>
 
@@ -187,7 +190,7 @@ If you cloned the repository, you can run it without Claude too:
 python3 skills/growth-measure/scripts/measure.py read examples/b2c/checkout-test.csv
 ```
 
-There are 26 more questions with an [answer key](examples/README.md), for a made-up B2B company and a made-up B2C shop.
+There are 31 more questions with an [answer key](examples/README.md), for a made-up B2B company and a made-up B2C shop.
 
 ## Follow one idea from ad to customer
 
@@ -198,7 +201,7 @@ An ad, an email and a page about the same idea usually have three different name
 | Kind | Example | Where |
 |-|-|-|
 | Someone else's rule | Gmail wants spam complaints under 0.1% | [Dated, with a link](shared/facts.md) |
-| Arithmetic and statistics | Range of a lift | In the scripts. They match SciPy and statsmodels, and 39 automatic tests run them |
+| Arithmetic and statistics | Range of a lift | In the scripts. They match SciPy, statsmodels and lifelines, and 50 automatic tests run them |
 | House rule | Judge a test after two weeks at least | Our opinion. [Change it](docs/guide.md#change-the-rules) |
 
 ## Works with
@@ -209,7 +212,7 @@ An ad, an email and a page about the same idea usually have three different name
 
 - It reads exports. The toolkit itself does not connect to your accounts, and it never changes anything live. If you add a platform's connector, that connector may be able to, so [keep approval on](docs/connectors.md#three-rules-before-you-connect).
 - It shows where something broke. The reason often needs a person who knows what changed that week.
-- Outside rules were read on 22 December 2026. Open the link before a big decision.
+- Outside rules were read between 22 and 24 December 2026. Open the link before a big decision.
 - Nothing here is legal advice.
 
 ## Contribute

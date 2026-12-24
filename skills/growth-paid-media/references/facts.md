@@ -41,6 +41,30 @@ Anything in a skill that is not listed here is arithmetic, statistics, or a hous
 - Outlook.com: domains sending more than 5,000 a day must pass SPF, DKIM and DMARC. Messages that fail have been rejected since 5 May 2025. [Microsoft](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730)
 - Apple Mail Privacy Protection downloads images in the background whether or not a person engages with the email. That makes open rates unreliable. [Apple](https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/)
 
+## Subscriptions and cancelling
+
+All read on 24 December 2026.
+
+- US: anyone selling online with automatic renewal or a trial that turns paid must state the main terms before taking billing details, get clear consent before charging, and offer a simple way to stop the charges (ROSCA). [15 USC 8403](https://www.govinfo.gov/link/uscode/15/8403)
+- US: the FTC's 2024 "click to cancel" rule is not in force. A court struck it down in July 2025. The FTC asked for comments on a new one in March 2026. The older rule that remains covers only prenotification plans. States have their own laws, which are not listed here. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-03-13/html/2026-04952.htm)
+- UK: new rules cover consumer subscription contracts made on or after 1 January 2027. They include reminder notices, a 14 day cooling-off period at the start and after some renewals, and a simple way to leave online if people joined online. Offers to stay must not slow people down, and questions about why must be optional. Business customers are not covered. [UK guidance](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf), published December 2026
+- EU: consumers can withdraw from most distance contracts within 14 days. Since 19 June 2026, sellers must offer an easy to find withdrawal function online. [EUR-Lex summary](https://eur-lex.europa.eu/EN/legal-content/summary/consumer-information-right-of-withdrawal-and-other-consumer-rights.html)
+- Stripe retries failed payments by itself on new accounts, up to 8 times in 2 weeks. After some declines, such as a lost or stolen card, a retry works only with a new payment method. [Stripe](https://docs.stripe.com/billing/revenue-recovery/smart-retries)
+
+## Outbound
+
+All read on 24 December 2026.
+
+- Gmail: Google's sender guidelines say not to buy email addresses, and not to send messages to people who did not sign up to get them. They also say to start with low volume and increase it slowly. [Google](https://support.google.com/mail/answer/81126?hl=en)
+- Google Workspace: 2,000 messages a day for each user, and 500 on a trial. Accounts that send spam can lose the right to send for good. [Google](https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace)
+- Microsoft 365: 10,000 recipients a day for each mailbox, plus a daily limit on outside recipients for the whole organization. Microsoft says to use a specialist provider for bulk commercial email. [Microsoft](https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits)
+- UK: the consent rule for marketing email does not apply to companies. It does apply to sole traders and some partnerships. Say who you are and how to opt out. A named work address is personal data, so data protection law applies and the person can always object. [ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
+- Canada: consent can be implied for 2 years after a purchase and 6 months after an inquiry. It can also be implied by a published work address, if nothing there says no such messages, and yours is about their work. The sender must prove consent. [CRTC](https://crtc.gc.ca/eng/com500/guide.htm)
+- US calls: most calls from a business to a business are exempt from the Telemarketing Sales Rule. Offers to employees for their own use are not. [FTC](https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule)
+- US calls: an AI generated voice counts as an artificial voice under the TCPA, so such calls need consent first. [FCC](https://www.fcc.gov/document/fcc-confirms-tcpa-applies-ai-technologies-generate-human-voices)
+- EU countries set their own rules for email to companies. They are not listed, because we have not checked them one by one. Check each country.
+- LinkedIn: its rules on software and automation are not summarized, because we could not read them at the source. Open [its page on prohibited software](https://www.linkedin.com/help/linkedin/answer/a1341387/prohibited-software-and-extensions?lang=en) first.
+
 ## Law, in short
 
 This is a pointer for a first check, and not legal advice. Your own country's rules may differ.

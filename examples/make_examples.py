@@ -359,8 +359,93 @@ def research():
     write("b2b/idea-customers.csv", ["idea", "customer", "revenue"], rows)
 
 
+def onboarding(rng, today):
+    """Fewer connect a carrier from September. Companies that run a first audit stay more often."""
+    rows = []
+    for i, start in enumerate(sorted(rng.choice(span(date(2026, 5, 1), date(2026, 12, 6))) for _ in range(840))):
+        plan = "Assisted" if rng.random() < .3 else "Self-serve"
+        connect = (.70 if start < date(2026, 9, 1) else .45) + (.12 if plan == "Assisted" else 0)
+        steps = ["", "", ""]
+        if rng.random() < connect:
+            steps[0] = start + timedelta(min(int(rng.expovariate(1 / 3)), 40))
+            if rng.random() < .75:
+                steps[1] = steps[0] + timedelta(1 + int(rng.expovariate(1 / 3)))
+                if rng.random() < .6:
+                    steps[2] = steps[1] + timedelta(int(rng.expovariate(1 / 4)))
+        left = ""
+        if rng.random() < (.16 if steps[1] else .46):
+            left = start + timedelta(5 + int(rng.expovariate(1 / 30)))
+            steps = [s if s and s <= left else "" for s in steps]
+        left = left if left and left <= today else ""
+        steps = [s if s and s <= today else "" for s in steps]
+        rows.append([f"S-{i + 1:04}", start, plan, *steps, left])
+    write("b2b/signups.csv", ["id", "signed_up", "plan", "connected_carrier", "first_audit", "invited_finance", "left"], rows)
+
+
+def subscribers(rng, today):
+    """Starter leaves fast, many losses are failed payments, and one large account hides in the money lost."""
+    rows = []
+    for i in range(620):
+        plan = "Starter" if rng.random() < .6 else "Team"
+        start = date(2025, 3, 1) + timedelta(rng.randrange((today - date(2025, 3, 1)).days))
+        end, monthly, day = "", 120 if plan == "Starter" else 480, 0
+        while start + timedelta(day) <= today:
+            day += 1
+            if rng.random() < {"Starter": .0045 if day <= 60 else .0015, "Team": .0010}[plan]:
+                end = start + timedelta(day)
+                break
+        end = end if end and end <= today else ""
+        reason = ("payment" if rng.random() < .36 else "cancel") if end else ""
+        rows.append([f"A-{i + 1:03}", start, end, monthly, plan, reason])
+    rows.append(["A-621", "2025-04-14", "2026-10-20", 6900, "Team", "cancel"])
+    write("b2b/customers.csv", ["id", "started", "ended", "monthly", "plan", "reason"], rows)
+
+
+def outbound(rng):
+    write("b2b/outbound.csv", ["name", "contacted", "bounced", "replies", "positive", "meetings", "optouts", "complaints", "hours"],
+          [["New logistics director", 420, 4, 34, 21, 15, 5, 0, 62], ["Bought list, food industry", 2600, 221, 96, 14, 5, 71, 9, 30],
+           ["Quick question subject", 610, 7, 67, 9, 6, 24, 1, 41], ["Carrier rate change", 380, 3, 26, 15, 10, 6, 0, 55]])
+    reasons = ["Opened a second warehouse in Leeds in November", "Hiring a freight cost analyst since 1 December", "New logistics director since October",
+               "Moved to a new carrier, per their press page", "Annual report names freight cost as a risk", "Added refrigerated routes this autumn"]
+    rows = []
+    for i in range(60):
+        country = rng.choice(["US", "US", "US", "GB", "DE", "CA"])
+        rows.append([f"K-{i + 1:03}", f"company{i // 2 + 1:02}.example", country, f"{reasons[i % 6]} ({i // 6 + 1})", "Company website",
+                     "published address" if country == "CA" else ""])
+    rows[4][0], rows[9][4], rows[10][4] = "K-002", "Purchased list", "Purchased list"
+    rows[14][3], rows[20][2] = "", ""
+    canada = next(r for r in rows[30:] if r[2] == "CA")
+    canada[5] = ""
+    for r in rows[44:56]:
+        r[3] = "They are a leader in their industry"
+    write("b2b/contacts.csv", ["id", "domain", "country", "reason", "source", "basis"], rows)
+    write("b2b/stop.csv", ["id", "domain"], [["K-007", ""], ["", "company12.example"]])
+    write("b2b/customer-domains.csv", ["domain"], [["company09.example"], ["company31.example"]])
+
+
+def orders(rng, today):
+    """People who start with the cleanser come back more. Sunscreen brings more first orders."""
+    rows, number = [], 0
+    for i in range(1500):
+        product = rng.choices(["Sunscreen", "Cleanser", "Gift set"], [.5, .35, .15])[0]
+        day = date(2026, 3, 1) + timedelta(rng.randrange((today - date(2026, 3, 1)).days + 1))
+        again, item = {"Sunscreen": .22, "Cleanser": .41, "Gift set": .12}[product], product
+        while day <= today:
+            number += 1
+            rows.append([f"C-{i + 1:04}", day, round(rng.uniform(24, 58), 2), item])
+            if rng.random() > again:
+                break
+            day, again, item = day + timedelta(max(5, round(rng.gauss(52, 16)))), .55, "Cleanser"
+    rows.sort(key=lambda r: (r[1], r[0]))
+    write("b2c/orders.csv", ["customer", "date", "amount", "product"], rows)
+
+
 if __name__ == "__main__":
     research()
+    onboarding(random.Random(41), date(2026, 12, 8))
+    subscribers(random.Random(42), date(2026, 12, 8))
+    outbound(random.Random(43))
+    orders(random.Random(44), date(2026, 12, 8))
     b2b()
     b2c()
     b2b_channels()

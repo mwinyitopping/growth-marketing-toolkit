@@ -1,6 +1,6 @@
 """Run with: python3 -m unittest discover tests
 
-Reference values come from SciPy and statsmodels, worked out separately.
+Reference values come from SciPy, statsmodels and lifelines, worked out separately.
 """
 import csv
 import filecmp
@@ -22,7 +22,8 @@ import growth_common as g  # noqa: E402
 SCRIPTS = {name: f"skills/growth-{skill}/scripts/{name}.py" for name, skill in {
     "measure": "measure", "funnel": "decide", "pace": "pace", "convert": "pace", "media": "paid-media", "seo": "seo",
     "ai_visibility": "geo", "cro": "cro", "email_check": "email", "copy_check": "copy", "social_check": "social",
-    "referrals": "referrals", "quotes": "research", "ideas": "measure", "growth_log": "decide"}.items()}
+    "referrals": "referrals", "quotes": "research", "ideas": "measure", "onboarding": "onboarding",
+    "retention": "retention", "outbound": "outbound", "growth_log": "decide"}.items()}
 
 
 def call(script, *args, cwd=None):
@@ -332,6 +333,118 @@ class Convert(Case):
         self.fails("convert", path, *self.BASE, "--currency", "Cur", "--out", out + "2", says="more than one currency")
 
 
+class Onboarding(Case):
+    STEPS = ("--steps", "a,b", "--as-of", "2026-12-08")
+
+    def test_sample(self):
+        out = self.ok("onboarding", "examples/b2b/signups.csv", "--steps", "connected_carrier,first_audit,invited_finance",
+                      "--as-of", "2026-12-08")
+        self.assertIn("BIGGEST LOSS: connected_carrier. 285 of 788", out)
+        self.assertIn("CHANGED: connected_carrier, from about 2026-09. 74% before, 47% since", out)
+        self.assertEqual(out.count("CHANGED:"), 1)
+        self.assertIn("STRONGEST SIGN: first_audit", out)
+
+    def test_time_is_fair(self):
+        """A step done late does not count, a recent signup is left out, and an early leaver is not compared."""
+        path = self.file("s.csv", "id,signed_up,a,b,left\n1,2026-09-01,2026-09-02,2026-09-30,\n2,2026-09-01,2026-09-01,2026-09-03,2027-01-01\n"
+                         "3,2026-09-01,,,2026-09-04\n4,2026-12-01,2026-12-01,2026-12-01,\n")
+        out = self.ok("onboarding", path, *self.STEPS)
+        self.assertIn("4 signups. 3 have had their full 14 days, 1 are too recent", out)
+        self.assertIn("LATE: 1 do b after day 14", out)
+        self.assertIn("67% of 3 ", out)
+        self.assertIn("1 left in the first 14 days", out)
+
+    def test_bad_files(self):
+        head = "id,signed_up,a,b\n"
+        self.fails("onboarding", self.file("a.csv", head + "1,2026-09-02,2026-09-01,\n"), *self.STEPS, says="before signed_up")
+        self.fails("onboarding", self.file("b.csv", head + "1,2026-09-02,,\n1,2026-09-02,,\n"), *self.STEPS, says="already on")
+        self.fails("onboarding", self.file("c.csv", head + "1,2026-12-07,,\n"), *self.STEPS, says="14 days old")
+
+
+class Retention(Case):
+    def test_survival_against_lifelines(self):
+        sys.path.insert(0, os.path.join(ROOT, "skills/growth-retention/scripts"))
+        import retention
+        rows, _, _ = retention.load_subs(os.path.join(ROOT, "examples/b2b/customers.csv"), "plan", g.day("2026-12-08", ""))
+        share, limits, _ = retention.survival(rows, 365)
+        self.assertAlmostEqual(share, 0.606942508853333, 10)
+        self.assertAlmostEqual(limits[0], 0.5673968141094955, 6)
+        self.assertAlmostEqual(limits[1], 0.6440645343583171, 6)
+        starter, team = ([r for r in rows if r["group"] == name] for name in ("Starter", "Team"))
+        self.assertAlmostEqual(retention.logrank_p(starter, team), 7.301434876790536e-05, 10)
+
+    def test_samples(self):
+        out = self.ok("retention", "subs", "examples/b2b/customers.csv", "--as-of", "2026-12-08", "--margin", 0.7, "--by", "plan")
+        for text in ("7 joined and left inside one month", "ONE CUSTOMER is 24%", "charge failed: 34 (36%)", "FASTEST LOSS: month 1.",
+                     "different from the rest"):
+            self.assertIn(text, out)
+        self.assertRegex(out, r"2026-10 +373 +13 +3.5% +9,780 +8.6%")
+        out = self.ok("retention", "orders", "examples/b2c/orders.csv", "--as-of", "2026-12-08", "--by", "product")
+        self.assertIn("502 customers are too new", out)
+        self.assertRegex(out, r"Cleanser +40% of 371")
+        self.assertRegex(out, r"Sunscreen +24% of 490")
+
+    def test_offer(self):
+        base = ("offer", "--monthly", 120, "--margin", 0.7, "--discount", 0.5, "--months", 3)
+        self.assertIn("breaks even if 36%", self.ok("retention", *base, "--stay", 6, "--extra", 0.4))
+        self.assertIn("VERDICT: LOSES MONEY.", self.ok("retention", *base, "--stay", 6, "--extra", 0.2))
+        self.assertIn("even on people it really saves", self.ok("retention", *base[:6], 0.9, *base[7:], "--stay", 3))
+        self.fails("retention", *base, "--stay", 2, says="cannot be shorter")
+
+    def test_bad_files_and_future_ends(self):
+        head = "id,started,ended,monthly,reason\n"
+        when = ("--as-of", "2026-12-08")
+        self.fails("retention", "subs", self.file("a.csv", head + "1,2026-05-02,2026-05-01,5,\n"), *when, says="ended before")
+        self.fails("retention", "subs", self.file("b.csv", head + "1,2026-05-02,,5,angry\n"), *when, says="payment, cancel")
+        out = self.ok("retention", "subs", self.file("c.csv", head + "1,2026-05-02,2027-01-31,5,\n2,2026-05-02,,5,\n"), *when)
+        self.assertIn("1 have an end date in the future", out)
+        self.assertIn("2 customers, 2 still here", out)
+        path = self.file("d.csv", "customer,date,amount\n1,2026-05-01,5\n1,2026-05-01,6\n2,2026-05-01,5\n2,2026-05-20,5\n")
+        out = self.ok("retention", "orders", path, *when)
+        self.assertIn("1 orders on the same day", out)
+        self.assertIn("50% of 2", out)
+
+
+class Outbound(Case):
+    MONEY = ("--hour-cost", 45, "--value", 9000, "--margin", 0.7, "--close", 0.2)
+
+    def test_plan(self):
+        out = self.ok("outbound", "plan", "--meetings", 12, "--rate", 0.015, "--accounts", 900, *self.MONEY)
+        for text in ("800 new people", "2.2 months. Too fast", "500 for each meeting", "contact 200 people", "breaks even at 0.60%"):
+            self.assertIn(text, out)
+        self.assertIn("DOES NOT COVER", self.ok("outbound", "plan", "--meetings", 12, "--rate", 0.004, *self.MONEY))
+        self.fails("outbound", "plan", "--meetings", 12, "--rate", 1.5, says="between 0 and 1")
+
+    def test_results(self):
+        out = self.ok("outbound", "read", "examples/b2b/outbound.csv", *self.MONEY)
+        for text in ("clearly brings more meetings than: Quick question subject, Bought list", "TOO CLOSE TO CALL against New logistics director: Carrier",
+                     "MOST REPLIES IS NOT MOST MEETINGS: Quick question", "STOP Bought list, food industry: 8.5% bounced", "0.35% pressed spam"):
+            self.assertIn(text, out)
+        path = self.file("r.csv", "name,contacted,replies,positive,meetings\nA,10,2,3,1\n")
+        self.fails("outbound", "read", path, says="more positive replies")
+
+    def test_list(self):
+        out_path = os.path.join(self.folder, "ready.csv")
+        out = self.ok("outbound", "list", "examples/b2b/contacts.csv", "--stop", "examples/b2b/stop.csv",
+                      "--customers", "examples/b2b/customer-domains.csv", "--out", out_path)
+        self.assertIn("38 ready for a person to read, 16 on hold, 6 to remove", out)
+        with open(out_path) as handle:
+            ready = list(csv.DictReader(handle))
+        self.assertEqual(len(ready), 38)
+        self.assertFalse({"K-007"} & {r["id"] for r in ready})
+        self.assertFalse({"company12.example", "company09.example"} & {r["domain"] for r in ready})
+
+    def test_list_details(self):
+        head = "id,domain,country,reason,source\n"
+        path = self.file("l.csv", head + "1,https://www.Acme.example/about,us,Moved,Website\n2,beta.example,CA,Moved,Website\n3,c.example,UK,Moved,Website\n")
+        out = self.ok("outbound", "list", path, "--stop", self.file("s.csv", "domain\nacme.example\n"))
+        self.assertIn("1 asked not to be contacted", out)
+        self.assertIn("Canada", out)
+        self.assertIn("GB 1", out)
+        self.assertIn("NO STOP LIST", self.ok("outbound", "list", path))
+        self.fails("outbound", "list", self.file("p.csv", head + "ana@x.example,x.example,US,Moved,Website\n"), says="not an email address")
+
+
 class Log(Case):
     def add(self, risk, change="Shorten checkout form"):
         return self.ok("growth_log", "--today", "2027-01-01", "add", "--area", "checkout", "--change", change, "--metric", "orders",
@@ -365,7 +478,7 @@ class Package(unittest.TestCase):
 
     def test_skills_are_complete(self):
         found = glob.glob(os.path.join(ROOT, "skills/*/SKILL.md"))
-        self.assertEqual(len(found), 13)
+        self.assertEqual(len(found), 16)
         for path in found:
             with open(path, encoding="utf-8") as handle:
                 text = handle.read()
@@ -407,7 +520,7 @@ class Package(unittest.TestCase):
         run = subprocess.run([sys.executable, os.path.join(ROOT, "build-zips.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(run.returncode, 0, run.stderr)
         zips = glob.glob(os.path.join(ROOT, "downloads/*.zip"))
-        self.assertEqual(len(zips), 15)
+        self.assertEqual(len(zips), 18)
         for path in zips:
             with tempfile.TemporaryDirectory() as away, zipfile.ZipFile(path) as archive:
                 self.assertEqual({n.split("/")[0] for n in archive.namelist()}, {os.path.basename(path)[:-4]})
