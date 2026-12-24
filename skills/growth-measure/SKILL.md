@@ -20,8 +20,9 @@ If `about-business.md` is in the folder, the attachments or the project, read it
 | A group that was held out of ads or email | `measure.py holdout --reached 90000 --reached-conversions 1900 --held 10000 --held-conversions 180 --split 90/10` |
 | Regions with and without ads | `measure.py market-plan history.csv`, then `measure.py market-read results.csv` |
 | Platform reports and a CRM or store export | `measure.py trust claimed.csv actual.csv` |
+| Spend and customers with a campaign ID such as `idea014` | `ideas.py spend.csv customers.csv --margin 0.7` |
 
-Every command is `python3 SKILL/scripts/measure.py ...`. Add `-h` to see the columns and options. Ask only for what a command needs. For a test, always ask how large it was planned to be and how many days it ran. If there was no plan, say so in the answer, because an unplanned stopping point makes any win weaker.
+Every command is `python3 SKILL/scripts/measure.py ...`, or `python3 SKILL/scripts/ideas.py ...` for the last row. `references/campaign-id.md` explains how to set the IDs up. Add `-h` to see the columns and options. Ask only for what a command needs. For a test, always ask how large it was planned to be and how many days it ran. If there was no plan, say so in the answer, because an unplanned stopping point makes any win weaker.
 
 ## Judge it in this order
 
@@ -84,4 +85,5 @@ python3 SKILL/scripts/growth_log.py add --kind test --area "checkout" --change "
 - The numeric rules (2 week minimum, 8 week maximum, p below 0.001 for a broken split) are house rules. Change them in `growth-settings.json`.
 - Market tests need groups picked at random. Hand-picked markets give a hint at best.
 - `trust` finds disagreement between two files. It does not say which ad earned a sale.
+- `ideas.py` adds up what each idea cost and who came through it. It does not show that the idea caused the sale.
 - Sources with dates are in `references/facts.md`.

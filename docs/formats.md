@@ -1,6 +1,6 @@
 # Shared formats
 
-Three small formats connect the skills. [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) already names campaigns the same way. A toolkit for another ad platform only needs to follow this page to work with Measure, Decide and Pace.
+Four small formats connect the skills. [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) already names campaigns the same way. A toolkit for another ad platform only needs to follow this page to work with Measure, Decide and Pace.
 
 Nothing here is required by a platform. These are house formats.
 
@@ -76,6 +76,15 @@ Add the next platform with `--append`. It skips title and total rows, refuses to
 | `closed_on`, `outcome`, `result`, `learning` | `won`, `lost`, `unclear` or `stopped`, and what you learned |
 
 The levels are explained in [evidence-and-risk.md](../shared/evidence-and-risk.md).
+
+## 4. Campaign IDs
+
+One idea, one ID such as `idea014`, in the link, the ad name, the form and the CRM. The rules and the setup for each platform and form tool are in [campaign-id.md](../shared/campaign-id.md). It is the same file in every toolkit.
+
+- The ID goes at the end of the ad, ad group or asset group name. Campaign names stay as they are in section 1.
+- A lead without an ID is `unknown`.
+- In the decision log, start `change` with the ID.
+- `growth-measure/scripts/ideas.py` adds up spend and customers by ID.
 
 ## Adding your own skill
 

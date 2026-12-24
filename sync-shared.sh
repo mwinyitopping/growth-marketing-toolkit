@@ -8,3 +8,6 @@ for skill in skills/*/; do
   cp shared/growth_common.py shared/growth_log.py "$skill/scripts/"
   cp shared/evidence-and-risk.md shared/facts.md "$skill/references/"
 done
+for name in growth-research growth-measure; do
+  cp shared/campaign-id.md "skills/$name/references/"
+done

@@ -1,0 +1,16 @@
+quote,file,person,kind,theme
+we only find the wrong invoices after we have paid them,call-01.txt,P01,call,errors found after paying
+Nobody looks at the fuel surcharge until the quarter is over.,call-02.txt,P02,call,errors found after paying
+We found a double charge from March in June,tickets.csv,P03,ticket,errors found after paying
+Where do I see invoices that are already paid but wrong?,tickets.csv,P05,ticket,errors found after paying
+only after the money was gone,reviews.txt,P06,review,errors found after paying
+Most customers get their money back in the first month.,call-01.txt,P01,call,errors found after paying
+month end is a mess,call-01.txt,P01,call,month end takes too long
+It takes us 11 days to close the month,call-02.txt,P02,call,month end takes too long
+freight is always the last thing,call-02.txt,P02,call,month end takes too long
+Finance is waiting for freight again,tickets.csv,P04,ticket,month end takes too long
+Month end still takes us forever.,reviews.txt,P08,review,month end takes too long
+The carriers never answer a dispute.,call-03.txt,P07,call,carriers ignore disputes
+I send the same dispute three times.,call-03.txt,P07,call,carriers ignore disputes
+That is my whole Tuesday.,call-03.txt,P07,call,carriers ignore disputes
+If you fix disputes I will sign tomorrow.,call-03.txt,P07,call,carriers ignore disputes

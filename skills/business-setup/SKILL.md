@@ -10,7 +10,7 @@ One business, one file, called `about-business.md`. Every marketing toolkit by M
 ## Steps
 
 1. **Look first.** If `about-business.md` exists, update it. Never start a second one. If not, use what they already gave you: their website, a brand document, an older `about.md`, an export. Say where each fact came from, so they can correct it.
-2. **Ask once.** Put what is still missing in one message, eight questions at most, the numbers first. "I don't know" is a fine answer.
+2. **Ask once.** Put what is still missing in one message, eight questions at most, the numbers first. Make the last one: "Paste one or two pieces you liked and one or two you rejected, and say why." "I don't know" is a fine answer.
 3. **Write the file** in the shape below. Leave out lines that do not apply. Keep it to one page.
 4. **Show it** and ask what is wrong. Then name the one unknown most worth finding, and why.
 5. **Say how to use it next time**, with the text at the end.
@@ -55,12 +55,20 @@ What the user says now wins over this file. No passwords or customer data here.
 - Legal or industry limits:
 - Tone, and words to avoid:
 - Proof we may use in public: (claim, source, date)
+
+## Examples
+Use the reason, not the wording. Do not copy a liked example into new work.
+
+| Liked or rejected | What it is | The words, or a link | Why, in the owner's words | Date |
+|-|-|-|-|-|
+| | | | | |
 ```
 
 ## Rules for filling it in
 
 - **Never guess.** Write `not known yet`. Do not fill a gap with a benchmark. If you worked a figure out, put the sum under From.
 - **Date each figure** `YYYY-MM-DD`, the day the person confirmed it or the day of the report it came from. Give every amount a currency.
+- **Examples** are real pieces, such as an ad, an email or a headline. Up to five liked and five rejected, a few lines each. The reason matters most, so ask for it: "too salesy" is weak, "sounds like we are begging" is useful. Never write the reason for them. When they reject a draft later, offer to add it. When the list is full, replace the oldest. Liked means it fits the brand. It does not mean it sold.
 - **Products or markets with different numbers** get a row each. Do not average them.
 - **Keep out** passwords, access keys, card details, and names or contact details of customers. If they paste some, leave them out and say so.
 - **Several businesses or clients:** one folder or project each, with its own file. Never mix them.

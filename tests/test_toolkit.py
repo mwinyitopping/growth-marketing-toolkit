@@ -22,7 +22,7 @@ import growth_common as g  # noqa: E402
 SCRIPTS = {name: f"skills/growth-{skill}/scripts/{name}.py" for name, skill in {
     "measure": "measure", "funnel": "decide", "pace": "pace", "convert": "pace", "media": "paid-media", "seo": "seo",
     "ai_visibility": "geo", "cro": "cro", "email_check": "email", "copy_check": "copy", "social_check": "social",
-    "referrals": "referrals", "growth_log": "decide"}.items()}
+    "referrals": "referrals", "quotes": "research", "ideas": "measure", "growth_log": "decide"}.items()}
 
 
 def call(script, *args, cwd=None):
@@ -205,6 +205,25 @@ class PlantedProblems(Case):
         out = self.ok("copy_check", "claims", "examples/b2b/draft.md", "--facts", "examples/b2b/facts.csv", "--today", "2026-12-22")
         self.assertIn("the proof expired", out)
 
+    def test_research(self):
+        out = self.ok("quotes", "examples/b2b/quotes.csv", "--sources", "examples/b2b/sources", "--angles", "examples/b2b/angles.csv")
+        self.assertIn("14 of 15 found word for word", out)
+        self.assertIn("It takes us 11 days", out)
+        self.assertIn("LOUD VOICE: 4 of 4 quotes come from P07", out)
+        self.assertRegex(out, r"READY[^\n]*\n    - idea001 Get back")
+        self.assertRegex(out, r"NEEDS PROOF[^\n]*\n    - Close the month")
+        self.assertRegex(out, r"TOO FEW PEOPLE[^\n]*\n    - Send a dispute once")
+
+    def test_ideas(self):
+        """9,000 over 7 is 1,286 and 6,000 over 16 is 375. 16 x 9,000 x 0.7 less 6,000 is 94,800."""
+        out = self.ok("ideas", "examples/b2b/idea-spend.csv", "examples/b2b/idea-customers.csv", "--margin", .7)
+        self.assertRegex(out, r"idea002 +6,000 +60 +16 +375 .*94,800")
+        self.assertRegex(out, r"idea001 +9,000 +120 +7 +1,286 ")
+        self.assertIn("idea002 against idea003: could be chance", out)
+        self.assertIn("idea002 against idea001: a real gap", out)
+        self.assertIn("SPEND WITHOUT AN ID: 1,200, 7%", out)
+        self.assertIn("4 of 29 customers have no ID", out)
+
     def test_social(self):
         out = self.ok("social_check", "examples/b2b/social-posts.csv")
         self.assertIn("customer result: DO MORE", out)
@@ -217,6 +236,46 @@ class PlantedProblems(Case):
         self.assertNotIn("IT PROBABLY ADDS", out)
         out = self.ok("referrals", "abuse", "examples/b2c/referral-orders.csv")
         self.assertIn("4 of 10 orders", out)
+
+
+class Research(Case):
+    HEAD = "quote,file,person,kind,theme\n"
+
+    def quotes(self, rows, source, *more):
+        folder = os.path.join(self.folder, "s")
+        os.makedirs(folder, exist_ok=True)
+        with open(os.path.join(folder, "a.txt"), "w", encoding="utf-8") as handle:
+            handle.write(source)
+        return self.file("q.csv", self.HEAD + rows), "--sources", folder, *more
+
+    def test_only_layout_may_differ(self):
+        source = "It\u2019s slow\nand the   price went up."
+        self.assertIn("1 of 1 found", self.ok("quotes", *self.quotes("It's slow and the price went up,a.txt,P1,call,x\n", source)))
+        for words in ("It's slow and the prices went up", "It's slow... went up", "low and the price", "it's slow"):
+            self.assertIn("0 of 1 found", self.ok("quotes", *self.quotes(f"{words},a.txt,P1,call,x\n", source)), words)
+
+    def test_repeats_and_contact_details(self):
+        out = self.ok("quotes", *self.quotes("call me,a.txt,P1,call,x\ncall me,a.txt,P2,call,x\ncall me at a@b.co,a.txt,P1,call,x\n", "call me at a@b.co"))
+        self.assertIn("same quote as", out)
+        self.assertIn("PRIVATE DETAILS", out)
+        self.assertIn("x: 1 person", out)
+
+    def test_bad_input(self):
+        self.fails("quotes", *self.quotes("a,../q.csv,P1,call,x\n", "a"), says="outside the sources folder")
+        self.fails("quotes", *self.quotes("a,a.pdf,P1,call,x\n", "a"), says="not a text file")
+        self.fails("quotes", *self.quotes("a,a.txt,,call,x\n", "a"), says="person is empty")
+        angles = self.file("angles.csv", "idea,theme,angle,proof,proof_source,offer\nidea001,x,a,,,\nidea001,x,b,,,\n")
+        self.fails("quotes", *self.quotes("a,a.txt,P1,call,x\n", "a"), "--angles", angles, says="already used")
+
+    def test_ids(self):
+        people = self.file("c.csv", "idea,customer\nidea001,yes\nIDEA001,no\nidea1,no\nidea002,yes\n")
+        spend = self.file("s.csv", "ad,spend\nA | IDEA001,10\nB | idea01,5\n")
+        out = self.ok("ideas", spend, people)
+        self.assertRegex(out, r"idea001 +10\.00 +2 +1 ")
+        self.assertIn("NOT READ AS AN ID: idea01, idea1.", out)
+        self.assertIn("No spend found for: idea002", out)
+        self.fails("ideas", self.file("t.csv", "ad,spend\nidea001 idea002,10\n"), people, says="cannot be split")
+        self.fails("ideas", spend, people, "--margin", .5, says="revenue column")
 
 
 class BadInput(Case):
@@ -299,9 +358,14 @@ class Package(unittest.TestCase):
                 self.assertTrue(filecmp.cmp(os.path.join(ROOT, "shared", name), os.path.join(folder, place, name), False),
                                 f"{folder}{place}/{name} is out of date. Run ./sync-shared.sh")
 
+    def test_campaign_id_page(self):
+        text = Path(ROOT, "shared/campaign-id.md").read_text(encoding="utf-8")
+        for name in ("growth-research", "growth-measure"):
+            self.assertEqual(Path(ROOT, "skills", name, "references/campaign-id.md").read_text(encoding="utf-8"), text, name)
+
     def test_skills_are_complete(self):
         found = glob.glob(os.path.join(ROOT, "skills/*/SKILL.md"))
-        self.assertEqual(len(found), 12)
+        self.assertEqual(len(found), 13)
         for path in found:
             with open(path, encoding="utf-8") as handle:
                 text = handle.read()
@@ -343,7 +407,7 @@ class Package(unittest.TestCase):
         run = subprocess.run([sys.executable, os.path.join(ROOT, "build-zips.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(run.returncode, 0, run.stderr)
         zips = glob.glob(os.path.join(ROOT, "downloads/*.zip"))
-        self.assertEqual(len(zips), 14)
+        self.assertEqual(len(zips), 15)
         for path in zips:
             with tempfile.TemporaryDirectory() as away, zipfile.ZipFile(path) as archive:
                 self.assertEqual({n.split("/")[0] for n in archive.namelist()}, {os.path.basename(path)[:-4]})
