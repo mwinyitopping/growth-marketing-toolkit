@@ -1,7 +1,7 @@
 {
   "name": "growth-marketing-toolkit",
   "owner": { "name": "Mwinyi Topping" },
-  "description": "Claude skills for growth marketers, B2B and B2C. Measure what works, decide what to fix, pace the budget.",
+  "description": "Skills for growth marketers, B2B and B2C. Measure what works, decide what to fix, pace the budget.",
   "plugins": [
     {
       "name": "growth-marketing-toolkit",

@@ -10,13 +10,13 @@
 
 # Growth Marketing Toolkit
 
-Fifteen skills that help Claude answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go, what should we say, why do customers leave. For B2B and B2C.
+Fifteen skills that help your AI assistant answer the questions growth marketers get asked: is this result real, what broke, will we land on budget, where should the money go, what should we say, why do customers leave. For B2B and B2C. They work in Claude, Codex, Copilot and Gemini.
 
 You bring an export and a question. You get a decision, the numbers under it, and what would change your mind.
 
 ## What you get
 
-- **Calculated numbers.** Each of the fifteen has a small calculator that does the statistics and the money maths the same way every time. Claude explains the result. It does not guess it.
+- **Calculated numbers.** Each of the fifteen has a small calculator that does the statistics and the money maths the same way every time. The AI explains the result. It does not guess it.
 - **A "not enough data" answer.** If a test is too small or the leads are too recent, it says so, and gives the date or the size that would settle it.
 - **Checks you would skip.** Broken test splits, rows exported twice, ad tags that fire twice, months of different length, deals that had no time to close.
 - **Memory.** All skills write to one [decision log](docs/formats.md#3-the-decision-log), so you see what is due, and what was tried before.
@@ -49,6 +49,8 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 ## How to use this
 
 You do not write code, and you do not need to learn commands. You install it once, then ask questions in plain words.
+
+Pick your app: [Claude](#in-the-claude-app-web-or-desktop), [Claude Code](#in-claude-code), or [Codex, Copilot and Gemini](#in-codex-microsoft-copilot-or-gemini).
 
 ### In the Claude app (web or desktop)
 
@@ -138,7 +140,7 @@ These ZIPs hold the same skills as the ones for Claude, packed the way Copilot a
 
 Every skill except Business setup comes with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
 
-Claude runs it for you. In the app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
+Your AI app runs it for you. In the Claude app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
 
 ### What to bring
 
@@ -154,12 +156,12 @@ Messy column names are fine. Take out names, emails and card details first. The 
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
+Ask: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
 
-What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
+What you say in the chat wins over the file, and the skills point out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Connect your accounts (optional)
 
@@ -184,7 +186,7 @@ Why it matters: about 3,105 people are missing from One page checkout. If none
 of them would have converted, the lift goes from +10.1% to +3.0%, p-value 0.420.
 ```
 
-If you cloned the repository, you can run it without Claude too:
+If you cloned the repository, you can run it without an AI too:
 
 ```
 python3 skills/growth-measure/scripts/measure.py read examples/b2c/checkout-test.csv
